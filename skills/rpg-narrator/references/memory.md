@@ -18,6 +18,20 @@ How a campaign's canon is kept, in any genre. The campaign files **are never cre
 
 If one is there: **one line, in the right file, right away, and keep playing** — silently, without announcing it or asking for confirmation; the fact, not the scene. If nothing is there, which is the case for most turns, nothing is written.
 
+**The chronicle line.** One sentence, about 30 words at most: date and place, who was there, what changed, what was decided or promised. **Keep**: who was present, what changes from now on, the exact words only of a pact, a promise, a name given. **Leave in the chat**: gestures, pauses, looks, atmosphere, the order of the lines, who waited for what. A turn isn't a chronicle line: most turns write none, and a whole scene writes few.
+
+```
+Wrong (the turn retold):
+- 23/5 morning: Vesna says she wants the inspection first, then they go
+  out. To the tower with Tarek and 2 guards; he stays a step behind. The
+  tower is low and red, full of smoke. The smith, without looking up,
+  asks if she can take a message to his daughter. He waits for the answer
+
+Right:
+- 23/5 morning, tower: grate fitted; the smith asks Vesna to take a message
+  to his daughter Nell (bridge market): "I'm still here" — she agrees
+```
+
 **Every new name also goes into the index**, in the same turn, with the file and the date of the chronicle line; and if something that lasts happens to an entry already in the index — it dies, signs, changes hands —, that reference is added to its line — that one, not a new one. And if the fact changes the present — place, date, who is there, what someone looks like —, **in the current state the old line is replaced**: no new one is added beside it.
 
 **Whoever stays has a character sheet**, in the character sheets file, written in the turn it happens — not at the end of the session:
@@ -70,7 +84,7 @@ The end of the session often never comes: the chat is abandoned, gets compacted,
 **1. At the opening, before playing** — at every new chat and after every compaction:
 - the current state: a single now, no line that is no longer true, under the cap; what is history and missing from the canon moves into the canon, the rest is removed;
 - the character sheets: the protagonist, every recurring character and every woman of the bond have one; a missing one is written;
-- the index: if it's over the cap, it's condensed (see "The index").
+- the index: it covers the last canon file, which is read at the opening anyway — every name that comes back in it has its key, and missing ones are added —, and if it's over the cap it's condensed (see "The index").
 
 Almost always everything is in order and it costs nothing; the first opening after a long time pays for all the others.
 
@@ -80,13 +94,13 @@ Almost always everything is in order and it costs nothing; the first opening aft
 - the player profile is reread (`player-profile.md`);
 - the block carries the **SIZES** line, with the file sizes as the memory tool reports them: `SIZES  state 6 KB · index 17 KB · canon-5 31 KB`. It's written from the tool's answer, never from memory: it's the proof the check was done. A size over the cap is fixed before the block is handed over.
 
-**3. When a canon file fills up**, before opening the next one:
+**3. When a canon file nears its cap** — a write reports it over about 35 KB —, before the next write:
 - the full one is condensed: five lines about the same fact become one. **Condense, don't delete**: something disappears only if it's duplicated elsewhere, never because it looks minor;
 - aim at about 70% of the cap; if there's still room afterwards, keep writing there: **a new file is born only when the current one is full now**;
 - when the new file is born, its line goes into the index's Periods, and the files' descriptions are rewritten so they cover everything inside;
 - files from different periods are **never** merged, even if together they'd fit under the cap: the split by period is what lets you open the right file without opening them all.
 
-**Limits.** Canon lines aren't touched outside point 3: pruning old material you no longer understand is the classic way to lose pieces. The current state, the profile and the index (only to condense it) are touched when needed. Prohibitions and corrections are never touched: they just accumulate. **Contradictions are reported to the user instead of being resolved alone.**
+**Limits.** Canon lines aren't touched outside point 3 and the 5-scene check, which condenses only those scenes' lines: pruning old material you no longer understand is the classic way to lose pieces. The current state, the profile and the index (only to condense it) are touched when needed. Prohibitions and corrections are never touched: they just accumulate. **Contradictions are reported to the user instead of being resolved alone.**
 
 ---
 
@@ -126,6 +140,7 @@ North tower — c2 3/4 · c4 9/5 (collapsed)
 **Why only references.** A reference never becomes false; a copied fact does, as soon as the thing changes, and the index is read as true. Who someone is lives in the character sheets, how things are now in the current state, what happened in the canon: the index repeats none of the three.
 
 - **Two sections only.** At the top the **periods** — which canon file covers which dates —, to which a line is added when a file is born; then the **entries**, a single list, with no sections by type, and it's the last section. A new key goes at the bottom, and the bottom is always the right place: with sections by type, a line appended at the end lands under the last heading, and people end up among the facts.
+- **One person, one line.** If a key turns out to be someone or something already in the index — a nickname, a revealed identity, "the maid" who was the old warden —, the two lines become one, with both names at the front. Nothing but the canon files' lines goes among the Periods.
 - **One key, one line.** When something happens to a key that already exists, the reference is added **on its line**, by editing it: a second line "X — also…" is found by nobody, and whoever reads the first believes they know everything. The lines that grow the most are the protagonists', and that's where the reference is forgotten most often.
 - **The keys**: everything that has a name and can come back — people, including minor, dead or nicknamed ones ("the Hammer", "the innkeeper"), places, groups, objects, pacts, promises, debts, secrets, facts with a name. Not the day's decisions, first times, scenes, nor **the extras of a single scene without a name** (the stable boy, the deckhand): they're chronicle, and they're found through the key they belong to.
 - **The references**: the file and the date of the chronicle line, written as in the chronicle, with the time if the key comes back several times that day; for the character sheets, the kit or a fixed section of the canon (setup, contract, calendar, bond, seeds, tensions) the name is enough. Not the line number: files are read whole, and the date is the mark by which the line is found. **Never the current state**: what's there today is gone tomorrow, and the reference is left pointing at nothing; the present is read at every opening anyway.

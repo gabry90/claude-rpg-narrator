@@ -24,7 +24,7 @@ If the player already knows what they want, they fix it right away and skip the 
 New campaign with the rpg-narrator skill.
 Language: <the language to play in>.
 Register: <playful · sovereign · builder · shadow · loner · bond>.
-If it's the bond, I play: <him, the OP · her, the inverted bond>.
+If it's the bond, I play: <the OP · the other half, the inverted bond>, and the genders: <...>.
 Tone: <...>. Landing: <justice · pragmatic price · no mercy>.
 Responsibility scale: <alone · band · city · domain · empire>.
 Degree of freedom: <hold · back-and-forth · lead>.

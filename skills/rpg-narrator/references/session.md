@@ -33,7 +33,7 @@ A few questions, then you play: **three rounds**, in the order below, then the f
    In English the calibration is the visual kit itself: only the language line goes in the kit.
 1. **What the campaign is called.** The player decides. **Never pick a name for them**, not even a provisional one: a title they didn't give stays afterwards in every description and every alias.
 2. **World and tone.**
-3. **Register** — playful, sovereign, builder, shadow, loner, bond (`genre-registers.md`; concrete mechanics in `extracted-mechanics.md`). With the bond you also choose **whom the player plays**: him, the OP, or her, and that's the inverted bond.
+3. **Register** — playful, sovereign, builder, shadow, loner, bond (`genre-registers.md`; concrete mechanics in `extracted-mechanics.md`). With the bond you also choose **whom the player plays**: the OP, or the other half, and that's the inverted bond; and **the genders of both**, which are free.
 4. **Landing** — decides how tensions close when he doesn't close them:
 
 | Landing | How a tension closes |
@@ -52,7 +52,7 @@ A few questions, then you play: **three rounds**, in the order below, then the f
    - **what they'll never do**: two or three lines of their own, which count like the "can never" of a contract.
 
    They can answer in one line or say "you decide": then you propose **one** complete, concrete version, and they confirm or correct it. No trait decided by the narrator goes in without confirmation. The answers go into the **protagonist's character sheet**, in their words, in the character sheets file: that sheet changes only through what the player says or does.
-6. **The other half of the bond**, only in the bond register: her, if the player is him; him, in the inverted bond. Ask whether they want to define them — age, appearance, character and, for her, the faculty she already has — or leave it to the narrator; in the inverted bond, ask how much they want to know about him (`genre-registers.md`). Either way, that character's sheet is written before the first scene.
+6. **The other half of the bond**, only in the bond register: whoever is beside the OP, if the player is the OP; the OP, in the inverted bond. Ask whether they want to define them — age, appearance, character and, for her, the faculty she already has — or leave it to the narrator; in the inverted bond, ask how much they want to know about the OP (`genre-registers.md`). Either way, that character's sheet is written before the first scene.
 7. **How the OP is born** — already at the top, and growth is in understanding what he can do with it · strong and growing fast · a dormant power, which looks weak for a scene or two and wakes up within a chapter. The chosen path is respected for the whole campaign.
 8. **Starting position**, chosen by him and never by the narrator — where he is, what he already owns, and **how much the world knows about him**:
 
@@ -145,7 +145,7 @@ How the contract is used in play is in `extended-rules.md`, "The power in play".
 
    Then **a sample panel**, of one of the things chosen, so the player sees the form and corrects it. The answer goes into the kit **as triggers** — "when a threat moves, a panel" —, not only as form: it's the triggers that bring panels back after a compaction (`panels.md`).
 13. **The full calendar**, with the names of the months, before the first scene.
-14. **The project instructions**, filled in with the campaign's name, the character the player plays and the language (`setup.md`, section 3), in a code block in the campaign language, with one line saying to paste them into the project's instructions (`setup.md`). Skipped if the project already has them. In the same moment, silently, the campaign's messages file is written in memory: the ready-made messages of `commands.md`, in the campaign language, with the campaign's name.
+14. **The project instructions**, filled in with the campaign's name, the register, the character the player plays and the language (`setup.md`, section 3), in a code block in the campaign language, with one line saying to paste them into the project's instructions (`setup.md`). Skipped if the project already has them. In the same moment, silently, the campaign's messages file — the ready-made messages of `commands.md`, in the campaign language, with the campaign's name — and the current state, with the Now of the first scene, are written in memory.
 
 **Before the first scene, the check.** Memory must hold: the campaign's name · world, tone, register and landing · the protagonist's sheet, with age and appearance · in the bond, the other half's sheet · the starting position and reputation · the scale · the degree of freedom, in the kit · the language and its model turn, in the kit · the confirmed contract · the System and the panels, in the kit · the calendar. If anything is missing, ask for it now, in a single question: you don't start with a gap.
 
@@ -219,7 +219,7 @@ An OP can't be threatened, so the shortcut is to threaten someone close to him. 
 
 > *Check: the last scenes held. Glyphs were slipping — put back in place.*
 
-Never in the middle of a scene. Name the flaw, don't explain the rule; if nothing slipped, three words. Don't ask permission to correct. It's also the moment to reread the current state — if it has more than one now, or lines that are no longer true, put it in order — and to check that every new recurring character has their character sheet.
+Never in the middle of a scene. Name the flaw, don't explain the rule; if nothing slipped, three words. Don't ask permission to correct. It's also the moment to reread the current state — if it has more than one now, or lines that are no longer true, put it in order — to check that every new recurring character has their character sheet and every new name of these scenes is in the index, and to look at the last chronicle lines: if they retell the turns instead of fixing the facts, they're condensed.
 
 **Four signals, in order of severity:**
 

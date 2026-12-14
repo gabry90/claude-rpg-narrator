@@ -239,6 +239,8 @@ It's scattered throughout the genre. The OP protagonist binds himself to someone
 
 It's the easiest pattern to ruin, because its typical failure is the doll who can only say yes: the rules below all exist to prevent it.
 
+**Genders are free**, as in the whole bond register: the OP can be her and the one raised him. "The queen" is the name of the pattern, not the sex of whoever rises.
+
 **If the player plays her** (the inverted bond), from here to the end of the file "the protagonist" is him, played by the narrator, and what these mechanics make her do is decided by the player: the adaptations in `genre-registers.md` apply.
 
 ## Before the rise — the courtship from the shadows

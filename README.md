@@ -1,6 +1,6 @@
 # RPG Narrator
 
-A game master for long-running role-playing campaigns: modern isekai fantasy with an overpowered protagonist, a video-game-style System and power without usage limits, and dark fantasy romance — including an "inverted" mode where the player plays the heroine beside an OP played by the narrator.
+A game master for long-running role-playing campaigns: modern isekai fantasy with an overpowered protagonist, a video-game-style System and power without usage limits, and dark fantasy romance — including an "inverted" mode where the player plays the other half of the bond beside an OP played by the narrator. Genders are free: the OP can be a woman, a man, or anyone the player chooses.
 
 The skill is built for campaigns that last weeks and survive many chats. It keeps the campaign in project memory — an index, a single current state, the canon by period, character sheets, a visual kit and the player's corrections — and rereads them at every session and after every compaction, so names, wounds, promises and appearances don't drift.
 
@@ -18,23 +18,9 @@ One project per campaign, so its memory and instructions don't mix with other ca
 
 1. **Create a project on claude.ai** named after the campaign, and check that memory is on in your settings.
 2. **Open a chat in the project** and send the new-campaign command (see Commands below).
-3. **At the end of session zero, paste the project instructions** the narrator gives you into the project's instructions. They come completed with the campaign's name, the character you play and the language. They're short on purpose: they make sure every chat of the project opens the skill and rereads the campaign before playing, even after a long chat is compacted.
+3. **At the end of session zero, paste the project instructions** the narrator gives you into the project's instructions. They come completed with the campaign's name, the register, the character you play and the language. They make sure every chat of the project opens the skill and rereads the campaign before playing, even after a long chat is compacted.
 
-The degree of freedom, the panels and the form of the turn aren't in the instructions: they live in the campaign's kit. You can also ask the narrator "how do I set this up?" at any time. For reference, the instructions look like this:
-
-```
-This project is the role-playing campaign "<campaign name>".
-Narrate it with the rpg-narrator skill. I play <protagonist>;
-you play everyone and everything else.
-At the start of every chat and after every compaction: reread the
-skill's SKILL.md, then from the project memory the index, the current
-state, the last canon file, the corrections, the character sheets
-and the kit, the kit last; then the model turn.
-The campaign files live only in the project memory: never as files in the chat.
-Nothing comes in from other campaigns: names, characters, places, premises, pacts, scenes.
-The degree of freedom, the panels and the form of the turn are in the kit.
-Language: <campaign language>. When resuming, don't summarise: start again from the scene.
-```
+The degree of freedom, the panels and the form of the turn aren't in the instructions: they live in the campaign's kit. You can also ask the narrator "how do I set this up?" at any time. For reference, the instructions have four short sections — the campaign, who plays whom, the opening, and the rules that tend to get forgotten — because project instructions stay in front of the narrator even after a compaction, while the skill has to be reread. The full template is in `skills/rpg-narrator/references/setup.md`.
 
 **Without claude.ai projects**: in Claude Code the same text goes in a `CLAUDE.md` in the campaign's folder, and the campaign files live beside it as Markdown. Where nothing persists between chats, the narrator says so once and closes every session with a resume block to paste into the next chat.
 

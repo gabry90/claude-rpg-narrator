@@ -117,6 +117,8 @@ They aren't watertight compartments: a campaign can be born builder and become s
 
 *Dark fantasy romance more than isekai. It sits on a different axis from the others: here **the narrative gravity isn't on the protagonist**.*
 
+**Genders are free.** This section is written in the genre's most common form — he the OP, she the other half —, but the OP can be a woman and the other half a man, or both the same sex. Where it says "him" and "her", read "the OP" and "the other half", with the genders chosen in session zero; the same holds for the harem, which can be of men or mixed.
+
 **The central pleasure:** he is a fixed point — powerful, opaque, unchanging. The one who changes is **her**, and the story turns around her: her fear, her choices, her rise. The OP is the condition of the world, not its subject.
 
 **How it's achieved:**

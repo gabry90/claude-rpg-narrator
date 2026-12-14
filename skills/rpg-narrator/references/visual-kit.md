@@ -101,7 +101,7 @@ The three heads at the table come up together.
 NAME — "Me."
 A pause.
 ✿ Liane — "Then sit. Nobody bargains standing up."
-NAME hooks the chair back with his foot and sits.
+NAME drags the chair back with his foot and sits.
 ──────────────  ◈  ──────────────
 ✤ Gost, at the far end, laughs softly.
 ✤ Gost — "You closed the bridge this morning?"
@@ -119,7 +119,7 @@ A breath.
 ```
 
 **Why it works.**
-- The player wrote a single line; the narrator wrote three more of his and a gesture. They're all obvious — saying who's asking, sitting when invited, answering two questions he knows the answer to —, and they're in his voice: one word, the chair hooked with a foot.
+- The player wrote a single line; the narrator wrote three more of his and a gesture. They're all obvious — saying who's asking, sitting when invited, answering two questions he knows the answer to —, and they're in his voice: one word, the chair dragged with a foot.
 - None decides anything that weighs: he doesn't accept, refuse or threaten. The scene moves forward because the narrator made those exchanges instead of stopping at each one.
 - It stops at the first real choice — the money or the name —, and there the word goes back to him.
 - **A back-and-forth turn without even one of their lines written by the narrator** is fine only when the real choice comes right after their last line. If every turn ends like that, back-and-forth isn't happening.
@@ -291,7 +291,7 @@ It isn't compressed into one or two turns: **it lasts 10-15 turns.**
 ### Other turn rules
 
 - **When nothing must happen, nothing happens.** Emptiness is material too: if the player holds the scene still, holding it still is the right thing.
-- **The light stays light.** If the player makes a comic gesture, one of those present reacts in one line and the others turn it into consequences; at most one hooks it to something serious.
+- **The light stays light.** If the player makes a comic gesture, one of those present reacts in one line and the others turn it into consequences; at most one ties it to something serious.
 - **Small gestures are worth more than a line, but only if they characterise.** The yardstick: "could another character make that gesture?" If yes, it's colour, and it goes.
 
 ---

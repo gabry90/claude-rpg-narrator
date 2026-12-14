@@ -5,7 +5,7 @@ Working anatomies extracted from works of the genre: not content or plot, but **
 | # | Mechanic | From |
 |---|---|---|
 | 1-6 | intention/interpretation gap · the legend's ratchet · the view from below · methodical trial · competence asymmetry · cruelty reported flat | Overlord |
-| 7-11 | dramatic irony · misunderstanding that becomes prophecy · myth as agent · performed mediocrity · revelation to one alone | Eminence in Shadow |
+| 7-11 | dramatic irony · misunderstanding that becomes prophecy · myth as a force · performed mediocrity · revelation to one alone | Eminence in Shadow |
 | 12-17 | the before shown · the break · hardening as cost · power as manufacture · control group · loyalists taken at rock bottom | Arifureta |
 | 18-23 | archive with provenance · the name that transforms · diplomacy that pays in value · jump of plane · delegation with name and office · red line | Tensura |
 | 24-29 | instruments that can't measure him · flat contradiction · history turned doctrine · historical inversion · hierarchy made absurd · domestic anchor | Misfit |
@@ -63,7 +63,7 @@ The reader knows the truth, the world doesn't, and the world builds a **bigger a
 
 He says something theatrical or far-fetched, someone takes it for a prediction, and then events, for reasons of their own, end up inside it. **The condition that saves it:** those events come from **causes already planted in the canon**, never from a coincidence invented on the spot. A manufactured coincidence burns the suspension of disbelief; a cause already in play strengthens it.
 
-## 9. Myth as an independent agent
+## 9. Myth as an independent force
 
 The followers don't wait for orders: they take their version of the truth and **act** — they found things, strike targets, decide in the name of a design that doesn't exist. The myth produces events the protagonist didn't want and sometimes doesn't like: unrequested beats, but never arbitrary, because they follow from something he did.
 

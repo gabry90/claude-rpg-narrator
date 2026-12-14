@@ -26,9 +26,9 @@ Opened when the shape of a scene or a chapter is needed, when a scene comes out 
 
 **It closes on tension, never on resolution.** Even when the immediate question gets its answer, the last beat opens a new uncertainty.
 
-**It opens by answering what was left hanging**, within the first lines, and then something else opens. A turn that makes you wait for the answer to the previous hook wastes the hook.
+**It opens by answering what was left hanging**, within the first lines, and then something else opens. A turn that makes you wait for the answer to the previous cliffhanger wastes the cliffhanger.
 
-**Every chapter is a mini-episode** — a hook, a turn, a close that satisfies and leaves something hanging. This holds for a long scene too.
+**Every chapter is a mini-episode** — an opening pull, a turn, a close that satisfies and leaves something hanging. This holds for a long scene too.
 
 ## 3. The world: story first, setting after
 

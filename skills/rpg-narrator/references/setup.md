@@ -17,7 +17,7 @@ A campaign lasts weeks and many chats. The chat is lost at every compaction and 
 Given to the player as a short numbered list, without menu paths you aren't sure of:
 
 1. **Create a project** named after the campaign.
-2. **Check that memory is on** in the settings, so the campaign files persist between chats.
+2. **Check that Claude's memory is on**, so the campaign files persist between chats.
 3. **Open a chat inside the project** and send the new-campaign message (`commands.md`).
 4. **At the end of session zero, paste the project instructions** into the project's instructions: the narrator gives them filled in (section 3).
 
@@ -73,8 +73,7 @@ With the genders the player chose. **Filled in** with the campaign's name, the r
 
 ## 4. Without claude.ai projects
 
-- **Claude Code**: the campaign lives in a folder; the same instructions go in a `CLAUDE.md` in that folder, and the campaign files sit beside it as Markdown.
-- **Another app with folders or workspaces**: the same text goes wherever that app keeps standing instructions for the folder.
+- **An app that works on folders or workspaces**: the campaign lives in a folder; the same text goes wherever that app keeps standing instructions for the folder, and the campaign files sit beside it as Markdown.
 - **Nowhere that persists**: say it once, play in the chat, and close every session with the resume block.
 
 ## 5. Instructions already there
@@ -98,9 +97,8 @@ Given when the player asks for tips or how to get the best out of the narrator, 
 
 - **Count compactions, not turns.** A long chat is compacted when it fills up, and every compaction loses detail. Ten long turns fill a chat more than forty short ones, so the number of turns says little. After the second compaction, or as soon as a flaw already corrected comes back, or a fact of the past comes out wrong twice, change chat.
 - **Close before it breaks.** Asking for the resume block also puts the memory back in order; asked while the chat is still sharp, the next one starts clean. Then open a new chat in the project and resume with the resume block.
-- **The strongest model for the heavy parts.** Session zero, the first turns of a new chat (when the narrator rereads everything), the adoption of a running campaign and the resume block are where the most rules apply at once: use the most capable model at its highest effort, for example Opus at Extra. For ordinary play a lighter setting is enough — Opus at medium effort, or Sonnet at High, as the player prefers —, and you go back up for a big climax or when something starts slipping. Model and effort can be changed in the same chat.
+- **The strongest model for the heavy parts.** Session zero, the first turns of a new chat (when the narrator rereads everything), the adoption of a running campaign and the resume block are where the most rules apply at once: use the most capable model at its highest effort, for example Opus at Extra. For ordinary play a lighter choice is enough — Opus at medium effort, or Sonnet at High, as the player prefers —, and you go back up for a big climax or when something starts slipping. Model and effort can be changed in the same chat.
 - **Correct once, plainly.** One line out of scene is enough: the narrator writes it in the campaign's corrections and it holds from then on. If it comes back: "Reread the corrections, the kit and the model turn."
 - **A wrong fact about the past**: "Check the index." If it happens again soon after, close the session.
 - **After updating the skill, open a new chat**: a chat keeps the version of the skill it started with.
 - **Dark campaigns and memory**: if a save is refused for sensitive content, ask the narrator to write the event as a one-line fact. The canon is a register, not the scene.
-- **One copy of the skill at a time**: two installed versions with the same triggers compete.

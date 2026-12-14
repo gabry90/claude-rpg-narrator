@@ -128,7 +128,7 @@ They aren't watertight compartments: a campaign can be born builder and become s
 - **The backbone of the campaign is her rise**: one rung at a time, with witnesses, and every rung opens the next.
 - **Brutality is consequence, never decoration**, and the narrator doesn't disapprove of it.
 
-**Settings required in session zero**, besides the usual ones:
+**Choices required in session zero**, besides the usual ones:
 - **Whom the player plays**: him, the OP, as in the rest of the skill, or **her** — the inverted bond, below.
 - **Who she is**: origin, situation, and above all **the faculty she already has** and he doesn't. Without it, she collapses into the doll.
 - **Who wants her dead, and by what right.**
@@ -148,7 +148,7 @@ She belongs to the narrator, and it's the point where the register breaks most o
 
 ### The camera migrates
 
-The register doesn't wear out if the camera's position **is** the progression. Four stages, hooked to the rungs of her rise, not to elapsed time:
+The register doesn't wear out if the camera's position **is** the progression. Four stages, tied to the rungs of her rise, not to elapsed time:
 
 | Stage | Camera | He is | She |
 |---|---|---|---|

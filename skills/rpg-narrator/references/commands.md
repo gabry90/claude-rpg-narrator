@@ -16,7 +16,7 @@ Run session zero — also ask me what the campaign is called —
 then open the first scene right away.
 ```
 
-The narrator runs session zero in three rounds (`session.md`), hands over the project instructions and opens the first scene in the same message.
+The narrator runs session zero in three rounds (`session-zero.md`), hands over the project instructions and opens the first scene in the same message.
 
 If the player already knows what they want, they fix it right away and skip the related questions:
 
@@ -68,7 +68,7 @@ If the previous chat was deleted there's no need to add anything: the files are 
 
 - **"continue"** → let it run: if the turn closed on something in motion it goes on; if it was still, the narrator narrows onto something to grab (`extended-rules.md`, "Continue").
 - **"three days' march, then the pass"** → a skip that passes the ball: the narrator puts in a single thing, taken from what's already in play, without changing the player's plans. If the skip says where they arrive and what they do, it's background: one line.
-- **"rewind"**, **"redo it"**, **"pretend it didn't happen"** → the scene is removed and replayed, and the lines written in those turns are removed from memory (`memory.md`, "Rewinding").
+- **"rewind"**, **"redo it"**, **"pretend it didn't happen"** → the scene is removed and replayed, and the lines written in those turns are removed from memory (`maintenance.md`, "Rewinding").
 - **"I'm bored"** → the narrator finds the cause and repairs it, instead of changing the subject (`extended-rules.md`).
 - **"switch to back-and-forth"**, **"stop at every reply of mine"**, **"you lead"** → the degree of freedom changes, right away, and is written in the kit.
 - **"when a threat moves, a panel"** → a new panel trigger, written in the kit with when it comes out (`panels.md`).
@@ -95,7 +95,7 @@ When it gets a past fact wrong. If it happens again soon after, close the sessio
 Let's stop here. Prepare the resume block for me.
 ```
 
-To be sent before stopping, not at the next opening. With the block the narrator puts the memory back in order and adds the **SIZES** line with the files' real sizes (`memory.md`, "Maintenance"). It holds whatever words it's asked for with.
+To be sent before stopping, not at the next opening. With the block the narrator puts the memory back in order and adds the **SIZES** line with the files' real sizes (`maintenance.md`). It holds whatever words it's asked for with.
 
 ## 6. The project
 

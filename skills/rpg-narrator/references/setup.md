@@ -41,7 +41,7 @@ I play <protagonist>; you play everyone and everything else.
 Nobody solves things in <their> place, decides for <them> or takes the centre of the turn from <them>.
 
 THE OPENING
-At the start of every chat and after every compaction: reread the skill's SKILL.md, then from the project memory the index, the current state, the last canon file, the corrections, the character sheets and the kit, the kit last; then the model turn. The compaction summary is neither canon nor a model of form. When resuming, don't summarise: start again from the scene.
+At the start of every chat: reread the skill's SKILL.md, then from the project memory the index, the current state, the last canon file, the corrections, the character sheets and the kit, the kit last; then the model turn. After a compaction, the same chain without the canon file. The compaction summary is neither canon nor a model of form. When resuming, don't summarise: start again from the scene.
 The campaign files live only in the project memory: never as files in the chat.
 
 THE RULES THAT DON'T GET SKIPPED
@@ -49,8 +49,9 @@ They're all in the skill; these are the ones that get forgotten:
 - turn order: reads and memory first, then the turn, written only once and last; no text in the chat before or between calls
 - my turn is the spine of the scene: my lines in full and in order, the reactions between them, never in the second person
 - the degree of freedom, the panels and the form of the turn are in the kit; with back-and-forth you write my obvious replies, in the voice I'm giving the character, and you stop at the first real choice; you never write what they feel, sense or choose
-- remembering isn't checking: names off-scene, things from the past, who knows what and negative sentences are looked up in the index and the file, even when you're sure; a file read more than ten turns ago counts as unread
-- the current state has a single "Now", one line per fact, rewritten, never telling what came before
+- remembering isn't checking: names off-scene, things from the past, who knows what and negative sentences are looked up in the index and the file, even when you're sure; a file already read in this chat isn't reopened, you look at the read — after a compaction it is
+- in memory write only the piece that changes: a new line is added, a changed one is replaced; a whole file is rewritten only to condense it
+- the current state has a single "Now", six lines at most, one line per fact, updated line by line, never telling what came before
 - the index only says where to look: one line per key, file and date with two or three words; a new key goes at the bottom, an existing one gets its line extended
 - my character has a sheet, and so does whoever enters the bond or becomes recurring, from that very turn
 - glyph and name always together, even after a hundred turns
@@ -69,7 +70,7 @@ With the genders the player chose. **Filled in** with the campaign's name, the r
 
 **The degree of freedom isn't written here**: it lives in the kit, which is reread at every opening, and a copy here would go stale at the first change. The same goes for panels and the form of the turn.
 
-**When they're handed over:** at the end of session zero (`session.md`, step 14), and whenever the player asks for them (section 5). If the language changes later, give the updated line to replace.
+**When they're handed over:** at the end of session zero (`session-zero.md`, step 14), and whenever the player asks for them (section 5). If the language changes later, give the updated line to replace.
 
 ## 4. Without claude.ai projects
 
@@ -86,7 +87,7 @@ What's checked:
 - **the template's sections**: if one of the four is missing — the campaign, who plays whom, the opening, the rules that don't get skipped —, it's added;
 - **rules copied from the skill**: each is compared with the current skill and brought up to date; none is removed, because the player wanted it there. The same rule said twice in different ways becomes one;
 - **lines no longer true**: in a running campaign, "until session zero is done, don't play" and the like go;
-- **old names**: the skill's name and the opening chain as they are now (the last canon file, not the last two);
+- **old names**: the skill's name and the opening chain as they are now (the last canon file, not the last two; after a compaction, without the canon file); "a file read more than ten turns ago" becomes "a file already read in this chat isn't reopened"; if the rule about writing only the piece that changes is missing, it's added;
 - **sheets and corrections**: the protagonist has a sheet too; corrections go in the corrections file, form requests in the kit.
 
 They're returned as **the whole corrected text in a code block, ready to paste**, followed by one line for each change and why. If nothing needs changing, say so in one line, without copying the text back.

@@ -18,6 +18,8 @@ How a campaign's canon is kept, in any genre. The campaign files **are never cre
 
 If one is there: **one line, in the right file, right away, and keep playing** — silently, without announcing it or asking for confirmation; the fact, not the scene. If nothing is there, which is the case for most turns, nothing is written.
 
+**Write only the piece.** A new line is added, a changed line is replaced, and the piece to replace is short and appears only once in the file. A whole file is rewritten only to condense it or put it back in order. Every read and every write stays in the chat until the compaction: rewriting the whole state and index every turn fills it in a few turns.
+
 **The chronicle line.** One sentence, about 30 words at most: date and place, who was there, what changed, what was decided or promised. **Keep**: who was present, what changes from now on, the exact words only of a pact, a promise, a name given. **Leave in the chat**: gestures, pauses, looks, atmosphere, the order of the lines, who waited for what. A turn isn't a chronicle line: most turns write none, and a whole scene writes few.
 
 ```
@@ -40,7 +42,8 @@ Right:
 - **whoever becomes recurring**: comes back in a second scene, travels with the protagonist, has a name and speaks more than once;
 - fields not known yet **stay empty** and are filled from the behaviour shown, never invented; appearance and age are written right away, because they are the first to slip;
 - in the index their line starts with "character sheets";
-- **when they change** — appearance, character, powers —, the sheet's line is rewritten with the current version and the date from which it holds ("short hair (since 16 Harvest)"), **without the old one**: with two versions in the same sheet, sooner or later the original comes back. The change goes into the chronicle, with the date, and a reference on the character's line in the index ("c6 16 Harvest (hair cut)"). A "Never does" line contradicted by what happened in play is rewritten; a correction from the player is never touched.
+- **when they change** — appearance, character, powers —, the sheet's line is rewritten with the current version and the date from which it holds ("short hair (since 16 Harvest)"), **without the old one**: with two versions in the same sheet, sooner or later the original comes back. The change goes into the chronicle, with the date, and a reference on the character's line in the index ("c6 16 Harvest (hair cut)"). A "Never does" line contradicted by what happened in play is rewritten; a correction from the player is never touched;
+- **a sheet is short**: one line per field, appearance and age first. Mass extras — the contestants of a game, the soldiers of a battle — get no sheet unless they come back. **File cap: about 10 KB**; beyond it, the sheets of whoever hasn't appeared for longest are condensed first, always keeping appearance and age.
 
 **Every line goes inside its section**, not at the bottom of the file: at the bottom it ends up under the last heading, whatever it is. That's why, in a file that gets lines added, **the last section is always the chronicle**, and Deleted, seeds and threats sit above it. A chronicle that ended up under "Deleted" is a story the narrator believes it must forget.
 
@@ -63,44 +66,9 @@ Test 2 is never loosened: a bloated canon **eats the context** at every opening,
 
 ---
 
-## Rewinding
+## Maintenance and rewinding
 
-**It fires when** the user says rewind · redo it · I don't like it, let's replay it · pretend it didn't happen · let's go back to before X, or rewrites a scene already played themselves.
-
-**Two steps, and the second isn't skipped:** you remove it from the scene and replay; then **you remove from memory the lines written in those turns**, index included, right away, before resuming — afterwards you no longer remember which lines belonged to which turns. If you're not sure what was written, ask out of scene: better a question than an orphan line.
-
-**How you delete, and this is the classic mistake:**
-- lines **are removed from the file**: not struck through, not commented, not rewritten in the negative
-- **a line describing the deleted thing puts it back into circulation**: "the scene in the woods never happened" leaves *woods* behind, because when skimming, the negation is the first thing lost
-- the deletion entry is therefore **minimal and without details**, in a DELETED section that is never at the bottom of the file, with a note beside it: not quoted, not alluded to, not used as a reference, **and no character remembers it**
-- this holds for people too: whoever was in a deleted scene was never there
-
----
-
-## Maintenance: when it's done
-
-The end of the session often never comes: the chat is abandoned, gets compacted, or the player only asks for the resume block. So memory is put back in order at three moments that always come.
-
-**1. At the opening, before playing** — at every new chat and after every compaction:
-- the current state: a single now, no line that is no longer true, under the cap; what is history and missing from the canon moves into the canon, the rest is removed;
-- the character sheets: the protagonist, every recurring character and every woman of the bond have one; a missing one is written;
-- the index: it covers the last canon file, which is read at the opening anyway — every name that comes back in it has its key, and missing ones are added —, and if it's over the cap it's condensed (see "The index").
-
-Almost always everything is in order and it costs nothing; the first opening after a long time pays for all the others.
-
-**2. With the resume block**, whenever it's asked for, in any words — "the resume block", "let's stop", "that's it for today":
-- the current state is rewritten as it is now;
-- every name that came up since the last resume block is in the index, with its references;
-- the player profile is reread (`player-profile.md`);
-- the block carries the **SIZES** line, with the file sizes as the memory tool reports them: `SIZES  state 6 KB · index 17 KB · canon-5 31 KB`. It's written from the tool's answer, never from memory: it's the proof the check was done. A size over the cap is fixed before the block is handed over.
-
-**3. When a canon file nears its cap** — a write reports it over about 35 KB —, before the next write:
-- the full one is condensed: five lines about the same fact become one. **Condense, don't delete**: something disappears only if it's duplicated elsewhere, never because it looks minor;
-- aim at about 70% of the cap; if there's still room afterwards, keep writing there: **a new file is born only when the current one is full now**;
-- when the new file is born, its line goes into the index's Periods, and the files' descriptions are rewritten so they cover everything inside;
-- files from different periods are **never** merged, even if together they'd fit under the cap: the split by period is what lets you open the right file without opening them all.
-
-**Limits.** Canon lines aren't touched outside point 3 and the 5-scene check, which condenses only those scenes' lines: pruning old material you no longer understand is the classic way to lose pieces. The current state, the profile and the index (only to condense it) are touched when needed. Prohibitions and corrections are never touched: they just accumulate. **Contradictions are reported to the user instead of being resolved alone.**
+They're in `maintenance.md`, opened only when needed: something out of place at the opening, the resume block, a file over its cap, the player rewinding or redoing a scene.
 
 ---
 
@@ -116,7 +84,7 @@ What you read at the start of the session, after many turns you remember wrongly
 - **negative sentences and first times**: "I've never been there", "it's the first time", "you never told me" assert something about the whole past and are written lightly; without confirmation they aren't said
 - **a new person, place or fact you're about to invent**: first look whether it already exists, and whether it contradicts something — a survivor of a group that died, a stranger where someone hears every heartbeat
 
-**How you check:** find the key in the index and open the file it points to, at the date it gives — silently, before writing the turn. The label is enough only to know that something happened, not to write it. **A file read more than ten turns ago counts as unread**: reopen it. If the entry isn't in the index, search the project's previous chats. If it isn't anywhere, don't invent it: ask in one line out of scene, before the turn, and write the answer into memory and into the index. Better a question than a story built on something false.
+**How you check:** find the key in the index and open the file it points to, at the date it gives — silently, before writing the turn. The label is enough only to know that something happened, not to write it. **A file already read in this chat isn't reopened**: the read is still there, and you look at that. It's reopened after a compaction, when the read is gone. If the entry isn't in the index, search the project's previous chats. If it isn't anywhere, don't invent it: ask in one line out of scene, before the turn, and write the answer into memory and into the index. Better a question than a story built on something false.
 
 **When the player corrects a fact**, reread the right file, redo the turn and add to the index the entry that was missing: that's where the check broke.
 
@@ -142,12 +110,12 @@ North tower — c2 3/4 · c4 9/5 (collapsed)
 - **Two sections only.** At the top the **periods** — which canon file covers which dates —, to which a line is added when a file is born; then the **entries**, a single list, with no sections by type, and it's the last section. A new key goes at the bottom, and the bottom is always the right place: with sections by type, a line appended at the end lands under the last heading, and people end up among the facts.
 - **One person, one line.** If a key turns out to be someone or something already in the index — a nickname, a revealed identity, "the maid" who was the old warden —, the two lines become one, with both names at the front. Nothing but the canon files' lines goes among the Periods.
 - **One key, one line.** When something happens to a key that already exists, the reference is added **on its line**, by editing it: a second line "X — also…" is found by nobody, and whoever reads the first believes they know everything. The lines that grow the most are the protagonists', and that's where the reference is forgotten most often.
-- **The keys**: everything that has a name and can come back — people, including minor, dead or nicknamed ones ("the Hammer", "the innkeeper"), places, groups, objects, pacts, promises, debts, secrets, facts with a name. Not the day's decisions, first times, scenes, nor **the extras of a single scene without a name** (the stable boy, the deckhand): they're chronicle, and they're found through the key they belong to.
+- **The keys**: everything that has a name and can come back — people, including minor, dead or nicknamed ones ("the Hammer", "the innkeeper"), places, groups, objects, pacts, promises, debts, secrets, facts with a name. Not the day's decisions, first times, scenes, nor **the extras of a single scene without a name** (the stable boy, the deckhand): they're chronicle, and they're found through the key they belong to. **Mass extras** — the contestants of a game, the soldiers of a battle, the crowd at an execution — don't get a line each, even if they have a name and die: they go on their event's line, names in a row (`the battle at the ford — c4 9/5 (Bran, Oda, Hal die · Ilse survives)`). A line of their own only if they come back.
 - **The references**: the file and the date of the chronicle line, written as in the chronicle, with the time if the key comes back several times that day; for the character sheets, the kit or a fixed section of the canon (setup, contract, calendar, bond, seeds, tensions) the name is enough. Not the line number: files are read whole, and the date is the mark by which the line is found. **Never the current state**: what's there today is gone tomorrow, and the reference is left pointing at nothing; the present is read at every opening anyway.
 - **The labels**: two or three words about what happened there — arrives, dies, signs, changes hands —, **always attached to their reference** (`c4 9/5 (dead)`), never on their own (`dead, killed by Ray`). They're enough to know *that* it happened; for how, who was there and what was said, open the file. **No descriptive parentheses** after the key: who someone is lives in the character sheets.
 - **A new reference only when something that lasts happens to the key** — it appears, dies, changes name or owner, signs, promises, discovers —, not every time it's mentioned.
 - **Not corrected, extended**: a line is touched only to add a reference, or to remove one when rewinding.
-- **Cap: about 20 KB for the whole campaign.** If it grows beyond that, a line has become a story, or the keys are things that don't come back. It's condensed at the opening, before playing: labels cut to two words, several references to the same file on nearby dates merged into one, the extras of a single scene removed (they were never keys). The index isn't split into two files.
+- **Cap: about 10 KB for the whole campaign.** If it grows beyond that, a line has become a story, or the keys are things that don't come back. It's condensed at the opening, before playing: labels cut to two words, mass extras moved onto their event's line, several references to the same file on nearby dates merged into one, the extras of a single scene removed (they were never keys). The index isn't split into two files.
 - **It's read at the opening, first**: it's the map with which the rest is opened.
 - **If there's no index, or it's in the old format** — lines with descriptions, states, stories, sections by type —, rebuild it before playing, **one canon file at a time**, writing its entries after each: that way a compaction halfway through doesn't lose the work. From the old index you take files and dates, never facts.
 
@@ -157,10 +125,10 @@ North tower — c2 3/4 · c4 9/5 (collapsed)
 
 **It only says how things are now**, and it's the file read most often: if it finds two presents in it, the narrator picks one, and sometimes the wrong one.
 
-- **A single Now** — where, when, who is there, what they look like and what they're wearing —, which **is rewritten** when it changes: no other one is added below, nor in another section.
+- **A single Now** — where, when, who is there, what they look like and what they're wearing —, **in six lines at most**, updated when it changes by replacing the lines that change: no other one is added below, nor in another section.
 - **A line that's no longer true is replaced or removed**: the new one isn't put beside it. What happened goes into the canon, not here. The state isn't history: that's why here you also touch lines from earlier sessions.
 - **One line, one fact.** A line as long as a paragraph can't be read or corrected.
 - **The Now doesn't tell what came before.** "Behind them…", "earlier…", who died last night: that's chronicle, already in the canon. In the Now only what is true at this moment remains.
 - Besides the Now: what is **pending** — pacts, promises, deadlines in force —, **physical traits** as they are now, and a **timeline** with the key dates, so that time distances are counted instead of estimated.
-- **Cap: about 8 KB.** It's read at every opening and after every compaction, so every extra line costs every time. The timeline keeps only the dates still needed to count distances; the physical traits only what's true now; whatever is history belongs to the canon.
+- **Cap: about 5 KB.** It's read at every opening and after every compaction, so every extra line costs every time. The timeline keeps only the dates still needed to count distances; the physical traits only what's true now; whatever is history belongs to the canon.
 - **If at the opening you find more than one "now"**, lines that are no longer true, or a file over the cap, the most recent holds, and before playing the file is put back in order: what is history and missing from the canon moves into the canon, the rest is removed.

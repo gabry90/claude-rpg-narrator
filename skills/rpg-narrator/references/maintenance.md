@@ -1,6 +1,6 @@
 # Memory maintenance
 
-Opened only when needed: at the opening if something is out of place, with the resume block, when a file goes over its cap, when the player rewinds. The rules of each file are in `memory.md`.
+Opened only when needed: at the opening if something is out of place, with the resume block, when a file goes over its cap, when the player rewinds. The rules of each file are in *memory*.
 
 **The caps:** current state about 5 KB · index about 10 KB · character sheets about 10 KB · one canon file about 20 KB.
 
@@ -27,15 +27,15 @@ The end of the session often never comes: the chat is abandoned, gets compacted,
 **1. At the opening, before playing** — at every new chat and after every compaction:
 - the current state: a single now, no line that is no longer true, under the cap; what is history and missing from the canon moves into the canon, the rest is removed;
 - the character sheets: the protagonist, every recurring character and every woman of the bond have one; a missing one is written;
-- the index: it covers the last canon file, which is read at the opening anyway — every name that comes back in it has its key, and missing ones are added —, and if it's over the cap it's condensed (`memory.md`, "The index");
-- the character sheets, if over the cap, are condensed (`memory.md`, "Whoever stays has a character sheet").
+- the index: it covers the last canon file, which is read at the opening anyway — every name that comes back in it has its key, and missing ones are added —, and if it's over the cap it's condensed (*memory*, "The index");
+- the character sheets, if over the cap, are condensed (*memory*, "Whoever stays has a character sheet").
 
 Almost always everything is in order and it costs nothing; the first opening after a long time pays for all the others.
 
 **2. With the resume block**, whenever it's asked for, in any words — "the resume block", "let's stop", "that's it for today":
 - the current state is rewritten as it is now;
 - every name that came up since the last resume block is in the index, with its references;
-- the player profile is reread (`player-profile.md`);
+- the player profile is reread (*player-profile*);
 - the block carries the **SIZES** line, with the file sizes as the memory tool reports them: `SIZES  state 4 KB · index 8 KB · sheets 9 KB · canon-5 15 KB`. It's written from the tool's answer, never from memory: it's the proof the check was done. A size over the cap is fixed before the block is handed over.
 
 **3. When a canon file nears its cap** — a write reports it over about 20 KB —, before the next write:

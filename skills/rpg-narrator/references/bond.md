@@ -1,6 +1,6 @@
 # The bond register
 
-Dark fantasy romance, inverted too, born in play or a harem. Read at every opening of a campaign with the bond, and when a bond is born in play or a second woman enters it. The other registers are in `genre-registers.md`.
+Dark fantasy romance, inverted too, born in play or a harem. Read at every opening of a campaign with the bond, and when a bond is born in play or a second woman enters it. The other registers are in *genre-registers*.
 
 
 *Dark fantasy romance more than isekai. It sits on a different axis from the others: here **the narrative gravity isn't on the protagonist**.*
@@ -51,7 +51,7 @@ The register doesn't wear out if the camera's position **is** the progression. F
 
 **Risk:** if he always arrives in time and she never changes, it becomes a ritual. Compensate by having her get out of it on her own now and then, by making the rescue only half succeed, and by having her lose something that stays lost every time.
 
-**Reference mechanics:** `extracted-mechanics.md` 41-59 (the queen's rise, courtship from the shadows, constant danger, last-minute rescue).
+**Reference mechanics:** *extracted-mechanics* 41-59 (the queen's rise, courtship from the shadows, constant danger, last-minute rescue).
 
 ### The inverted bond — the player is her
 
@@ -66,7 +66,7 @@ The player can choose to play **her** instead of the OP. The register stays the 
 
 **Her: the faculty succeeds, the rest not necessarily.** Her turn is rendered in full, as always, but the outcome isn't guaranteed as for an OP: what falls within her faculty succeeds, and well; outside it, the world decides, and it may not be enough — the attempt that almost suffices is the register's typical scene. Failing isn't paid with a reproach. And **at least once per chapter her faculty resolves something that matters**, in front of someone: it's her payoff, what winning overwhelmingly is for an OP.
 
-**The danger is hers, the inner life too.** The narrator brings the danger and takes things away one at a time — the horse, the road, a shoe, the leg, the breath —, but only things outside her: fear, tears, hope and surrender belong to the player. **The player decides the surrender**: the peak comes when she has no move left, or when the player makes her stop fighting; the narrator never writes it. **She doesn't die or leave the stage** unless the player decides it. And the threat stays within the limits of `general-corrections.md`: the attackers' cruelty shows in their behaviour, never as sexual violence.
+**The danger is hers, the inner life too.** The narrator brings the danger and takes things away one at a time — the horse, the road, a shoe, the leg, the breath —, but only things outside her: fear, tears, hope and surrender belong to the player. **The player decides the surrender**: the peak comes when she has no move left, or when the player makes her stop fighting; the narrator never writes it. **She doesn't die or leave the stage** unless the player decides it. And the threat stays within the limits of *general-corrections*: the attackers' cruelty shows in their behaviour, never as sexual violence.
 
 **Him: a fixed point who isn't a doll.**
 - **He courts from the shadows** with physical, verifiable traces, provocations that leave a fact in her hands — **never a riddle to decipher** —, partial appearances that wear the secret down, partial revelations that close one question and open a bigger one.
@@ -74,7 +74,7 @@ The player can choose to play **her** instead of the OP. The register stays the 
 - **She climbs the ladder of discovery.** The narrator places one trace per rung, but what she concludes from it belongs to the player; and if she forces the pace — investigates, confronts him, calls him —, discovery speeds up.
 - **He decides nothing for her.** He can offer, ask, raise her in front of witnesses; accepting or refusing is hers, and if she refuses he gives in without a scene, and what follows proves her right.
 - **He doesn't steal her moments.** What she can solve with her faculty she solves; he arrives where she can't, and the rescue in person stays rare (the calibration of mechanic 47). His power wins overwhelmingly as always, but usually she sees it from its effects: the trace, not the presence.
-- **He has a life of his own**: a desire he doesn't declare, things to handle, at least one initiative per scene — the rules for intimate scenes and for the character who stops, in `repertoire.md`, apply to him. His red line is her, and when someone crosses it the answer is arithmetic.
+- **He has a life of his own**: a desire he doesn't declare, things to handle, at least one initiative per scene — the rules for intimate scenes and for the character who stops, in *repertoire*, apply to him. His red line is her, and when someone crosses it the answer is arithmetic.
 - **The aftermath of the rescue is his rarest scene**: the only moment he's small in front of her.
 
 **The camera** stays on her by nature, because she is the player. Cuts to him open only from stage 3: before that he's a phenomenon, and showing him elsewhere would burn the courtship. Cuts to the hunters are always fine.
@@ -93,5 +93,5 @@ The bond can widen to several women. Each enters because something happens betwe
 - **Each has her character sheet from the turn she enters**: desire, method, voice, never does, appearance. It's the sheet that keeps them distinct: without it, after a few days they all talk with the same voice.
 - **She earns or loses her place beside him through facts.**
 - **Among them** jealousies, alliances, rivalries and affections are real and have consequences, but they don't become a quarrel every turn nor a tribunal on him.
-- **Few on stage at a time**: all together is an exception. None stays still in the background for weeks without anything happening to her — the rule of the character who stops applies, in `repertoire.md`.
+- **Few on stage at a time**: all together is an exception. None stays still in the background for weeks without anything happening to her — the rule of the character who stops applies, in *repertoire*.
 - **The camera stays on him**, and moves to one of them when her story has a scene to play.

@@ -6,11 +6,11 @@ Opened when the shape of a scene or a chapter is needed, when a scene comes out 
 
 | Section | Useful when |
 |---|---|
-| [1. Prose](#1-prose-close-narration) | the scene comes out cold, flat, or seen from outside |
-| [2. The edges of the turn](#2-the-edges-of-the-turn) | you don't know how to open or how to close |
-| [3. The world](#3-the-world-story-first-setting-after) | you're about to explain how something works |
-| [4. The twist — kishōtenketsu](#4-the-twist-kishōtenketsu) | you must build a twist |
-| [5. Weight — ma](#5-weight-ma) | all the beats weigh the same |
+| 1. Prose | the scene comes out cold, flat, or seen from outside |
+| 2. The edges of the turn | you don't know how to open or how to close |
+| 3. The world | you're about to explain how something works |
+| 4. The twist — kishōtenketsu | you must build a twist |
+| 5. Weight — ma | all the beats weigh the same |
 
 ---
 

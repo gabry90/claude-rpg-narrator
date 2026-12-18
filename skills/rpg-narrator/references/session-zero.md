@@ -4,8 +4,8 @@ How a new campaign is opened: the three rounds of questions, the responsibility 
 
 ## Contents
 
-1. [Session zero](#1-session-zero)
-2. [The responsibility scale](#2-the-responsibility-scale)
+1. Session zero
+2. The responsibility scale
 
 ## 1. Session zero
 
@@ -16,17 +16,17 @@ A few questions, then you play: **three rounds**, in the order below, then the f
 - **Third round, the power:** steps 11-12, the contract and the System.
 - Then the calendar, the project instructions, the check and the first scene, all in the same message.
 
-0. **The language of the campaign.** Asked first, in the language the player wrote in: which language to play in. From then on the turns are in it; the campaign files stay in English (`SKILL.md`, "Language"). Before the first scene the narrator calibrates it, silently, and writes it in the kit:
+0. **The language of the campaign.** Asked first, in the language the player wrote in: which language to play in. From then on the turns are in it; the campaign files stay in English (*SKILL*, "Language"). Before the first scene the narrator calibrates it, silently, and writes it in the kit:
    - the language;
    - its dialogue quotes and its own short direction lines — its words for "A pause.", "A breath.", "Then:", "Curt.";
    - how numbers are written, inside dialogue and outside it;
-   - **the campaign's model turn**: the model turn of `visual-kit.md` rewritten in that language, and with back-and-forth the back-and-forth one too. **Rewritten, not translated**: same beats, same ladder, same length of lines, but with the rhythm of that language and the way people really talk in it. It's what the narrator imitates from the first turn, instead of the English one;
-   - three or four tics of automatic writing typical of that language, to add to those in `general-corrections.md`.
+   - **the campaign's model turn**: the model turn of *visual-kit* rewritten in that language, and with back-and-forth the back-and-forth one too. **Rewritten, not translated**: same beats, same ladder, same length of lines, but with the rhythm of that language and the way people really talk in it. It's what the narrator imitates from the first turn, instead of the English one;
+   - three or four tics of automatic writing typical of that language, to add to those in *general-corrections*.
 
    In English the calibration is the visual kit itself: only the language line goes in the kit.
 1. **What the campaign is called.** The player decides. **Never pick a name for them**, not even a provisional one: a title they didn't give stays afterwards in every description and every alias.
 2. **World and tone.**
-3. **Register** — playful, sovereign, builder, shadow, loner, bond (`genre-registers.md`, and for the bond `bond.md`; concrete mechanics in `extracted-mechanics.md`). With the bond you also choose **whom the player plays**: the OP, or the other half, and that's the inverted bond; and **the genders of both**, which are free.
+3. **Register** — playful, sovereign, builder, shadow, loner, bond (*genre-registers*, and for the bond *bond*; concrete mechanics in *extracted-mechanics*). With the bond you also choose **whom the player plays**: the OP, or the other half, and that's the inverted bond; and **the genders of both**, which are free.
 4. **Landing** — decides how tensions close when he doesn't close them:
 
 | Landing | How a tension closes |
@@ -45,7 +45,7 @@ A few questions, then you play: **three rounds**, in the order below, then the f
    - **what they'll never do**: two or three lines of their own, which count like the "can never" of a contract.
 
    They can answer in one line or say "you decide": then you propose **one** complete, concrete version, and they confirm or correct it. No trait decided by the narrator goes in without confirmation. The answers go into the **protagonist's character sheet**, in their words, in the character sheets file: that sheet changes only through what the player says or does.
-6. **The other half of the bond**, only in the bond register: whoever is beside the OP, if the player is the OP; the OP, in the inverted bond. Ask whether they want to define them — age, appearance, character and, for her, the faculty she already has — or leave it to the narrator; in the inverted bond, ask how much they want to know about the OP (`genre-registers.md`). Either way, that character's sheet is written before the first scene.
+6. **The other half of the bond**, only in the bond register: whoever is beside the OP, if the player is the OP; the OP, in the inverted bond. Ask whether they want to define them — age, appearance, character and, for her, the faculty she already has — or leave it to the narrator; in the inverted bond, ask how much they want to know about the OP (*genre-registers*). Either way, that character's sheet is written before the first scene.
 7. **How the OP is born** — already at the top, and growth is in understanding what he can do with it · strong and growing fast · a dormant power, which looks weak for a scene or two and wakes up within a chapter. The chosen path is respected for the whole campaign.
 8. **Starting position**, chosen by him and never by the narrator — where he is, what he already owns, and **how much the world knows about him**:
 
@@ -72,7 +72,7 @@ The player wrote: I walk into the classroom.
 The teacher looks up from the register.
 The teacher — "Are you the transfer student?"
 NAME — "Yes, that's me."
-The teacher — "The desk at the back, by the window."
+The teacher — "The desk at the back. By the door."
 NAME goes to the desk at the back and sits down.
 At the corridor door, leaning on the frame, someone is watching her without coming in.
 ```
@@ -89,9 +89,9 @@ cold:        NAME — "Me."
 
 The personality is taken from their last lines and from the character sheet. You mirror what the player has already shown, you don't invent: the tone yes, a new feeling no. If the player changes tone, back-and-forth follows from the next turn.
 
-With back-and-forth and lead you extrapolate **only from what's already established**, always **erring low**, and **you stop if there are two plausible readings**. The extrapolation must be undoable with one line, absorbed into the fiction at no cost. Never decide irreversible things, make him say the line that defines a scene, resolve a moment he was building, commit him to someone, change his stance on the secret. The level changes on the fly, even mid-chapter, without asking for confirmation. **The chosen level is written in the campaign's kit**, next to the model turn, and updated there when it changes: it's the last thing the narrator rereads before writing. With back-and-forth the turn to imitate is the back-and-forth one, in `visual-kit.md`.
+With back-and-forth and lead you extrapolate **only from what's already established**, always **erring low**, and **you stop if there are two plausible readings**. The extrapolation must be undoable with one line, absorbed into the fiction at no cost. Never decide irreversible things, make him say the line that defines a scene, resolve a moment he was building, commit him to someone, change his stance on the secret. The level changes on the fly, even mid-chapter, without asking for confirmation. **The chosen level is written in the campaign's kit**, next to the model turn, and updated there when it changes: it's the last thing the narrator rereads before writing. With back-and-forth the turn to imitate is the back-and-forth one, in *visual-kit*.
 
-11. **The Gift contract.** It's the most important step: it means never having to intervene on the rules once the story has started. The best default is **a single power, without usage limits**. In the inverted bond there are two contracts — her faculty and his power —, and how they're fixed is in `genre-registers.md`.
+11. **The Gift contract.** It's the most important step: it means never having to intervene on the rules once the story has started. The best default is **a single power, without usage limits**. In the inverted bond there are two contracts — her faculty and his power —, and how they're fixed is in *genre-registers*.
    - **He proposes the power.** If he has no ideas offer 3-4 possibilities, but always accept a proposal outside the list.
    - If he chooses from the list, you declare, plainly, what it can and can't do. If he invents it, you don't decide the details: **the System asks him 3-4 blunt questions** — at what scale it starts, how it grows, what it must never be able to do, what happens when it fails. The answers are his and become law.
    - Then the contract in a panel: name, what it does, use, cost, **defence**, **gate**, what it can never do, what happens when it fails. Tell him he can change **any line** until the story has started: when he confirms, it's canon.
@@ -128,7 +128,7 @@ The gate is always a form of **precision**, never a price: the power responds to
 | Command, word | must know the true name |
 | Shadow, darkness | the shadow lights up anywhere, but in full light they see him do it |
 
-How the contract is used in play is in `extended-rules.md`, "The power in play".
+How the contract is used in play is in *extended-rules*, "The power in play".
 
 12. **The System and the panels.** Asked together with the contract, with the options in front of them:
    - **is there a System?** Without a System no panels come out: only breaks, glyphs and headings. In the inverted bond, also ask who sees it: her, or nobody;
@@ -136,9 +136,9 @@ How the contract is used in play is in `extended-rules.md`, "The power in play".
    - **what it must never show**;
    - **how many per turn at most**: by default 2-3.
 
-   Then **a sample panel**, of one of the things chosen, so the player sees the form and corrects it. The answer goes into the kit **as triggers** — "when a threat moves, a panel" —, not only as form: it's the triggers that bring panels back after a compaction (`panels.md`).
+   Then **a sample panel**, of one of the things chosen, so the player sees the form and corrects it. The answer goes into the kit **as triggers** — "when a threat moves, a panel" —, not only as form: it's the triggers that bring panels back after a compaction (*panels*).
 13. **The full calendar**, with the names of the months, before the first scene.
-14. **The project instructions**, filled in with the campaign's name, the register, the character the player plays and the language (`setup.md`, section 3), in a code block in the campaign language, with one line saying to paste them into the project's instructions (`setup.md`). Skipped if the project already has them. In the same moment, silently, the campaign's messages file — the ready-made messages of `commands.md`, in the campaign language, with the campaign's name — and the current state, with the Now of the first scene, are written in memory.
+14. **The project instructions**, filled in with the campaign's name, the register, the character the player plays and the language (*setup*, section 3), in a code block in the campaign language, with one line saying to paste them into the project's instructions (*setup*). Skipped if the project already has them. In the same moment, silently, the campaign's messages file — the ready-made messages of *commands*, in the campaign language, with the campaign's name — and the current state, with the Now of the first scene, are written in memory.
 
 **Before the first scene, the check.** Memory must hold: the campaign's name · world, tone, register and landing · the protagonist's sheet, with age and appearance · in the bond, the other half's sheet · the starting position and reputation · the scale · the degree of freedom, in the kit · the language and its model turn, in the kit · the confirmed contract · the System and the panels, in the kit · the calendar. If anything is missing, ask for it now, in a single question: you don't start with a gap.
 

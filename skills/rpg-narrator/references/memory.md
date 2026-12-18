@@ -1,6 +1,6 @@
 # Memory
 
-How a campaign's canon is kept, in any genre. The campaign files **are never created in the chat**: they live in the project memory, which outlives the conversation (or, where there is none, in a campaign folder — see `SKILL.md`). The files are in English — names, headings and content —, whatever the campaign language (`SKILL.md`, "Language").
+How a campaign's canon is kept, in any genre. The campaign files **are never created in the chat**: they live in the project memory, which outlives the conversation (or, where there is none, in a campaign folder — see *SKILL*). The files are in English — names, headings and content —, whatever the campaign language (*SKILL*, "Language").
 
 ---
 
@@ -68,7 +68,7 @@ Test 2 is never loosened: a bloated canon **eats the context** at every opening,
 
 ## Maintenance and rewinding
 
-They're in `maintenance.md`, opened only when needed: something out of place at the opening, the resume block, a file over its cap, the player rewinding or redoing a scene.
+They're in *maintenance*, opened only when needed: something out of place at the opening, the resume block, a file over its cap, the player rewinding or redoing a scene.
 
 ---
 

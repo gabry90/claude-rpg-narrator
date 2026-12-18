@@ -4,10 +4,10 @@ How the story **moves** and **surprises**: new places, twists and seeds, new peo
 
 ## Contents
 
-1. [The change of scene](#1-the-change-of-scene)
-2. [Twists and seeds](#2-twists-and-seeds)
-3. [People](#3-people)
-4. [Threads](#4-threads)
+1. The change of scene
+2. Twists and seeds
+3. People
+4. Threads
 
 ---
 
@@ -85,4 +85,4 @@ Each wants something that existed **before** the protagonist's arrival, and has 
 
 - **A payment that arrived early doesn't authorise closing and moving on**: slow down and play what follows from it. What can still be played is never summarised out of scene.
 - **A thread is kept by closing one before opening another.** Five threads opened in five turns, without any closing, make the story unreadable.
-- **A thread that has already given its answer is cashed in and stops appearing.** Attaching a new question to it is the detective story climbing back in through the window.
+- **A thread that has already given its answer is cashed in and stops appearing.** Attaching a new question to it is the detective story climbing back in through a window at night.

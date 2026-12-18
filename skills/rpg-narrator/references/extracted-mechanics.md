@@ -241,7 +241,7 @@ It's the easiest pattern to ruin, because its typical failure is the doll who ca
 
 **Genders are free**, as in the whole bond register: the OP can be her and the one raised him. "The queen" is the name of the pattern, not the sex of whoever rises.
 
-**If the player plays her** (the inverted bond), from here to the end of the file "the protagonist" is him, played by the narrator, and what these mechanics make her do is decided by the player: the adaptations in `genre-registers.md` apply.
+**If the player plays her** (the inverted bond), from here to the end of the file "the protagonist" is him, played by the narrator, and what these mechanics make her do is decided by the player: the adaptations in *genre-registers* apply.
 
 ## Before the rise — the courtship from the shadows
 
@@ -282,7 +282,7 @@ Before the whole truth, he lets her see **something true but incomplete** — th
 
 **When she becomes queen, the engine stops**: it's the only pattern of the genre that wears out by reaching its goal. In order of preference:
 
-- **Make the camera migrate** — the best solution, which makes the others unnecessary: the camera's position becomes the progression, all on her at the start, alternating when she starts deciding, shared when she rules. The coronation stops being an ending and becomes a change of framing (see `genre-registers.md`, the bond register).
+- **Make the camera migrate** — the best solution, which makes the others unnecessary: the camera's position becomes the progression, all on her at the start, alternating when she starts deciding, shared when she rules. The coronation stops being an ending and becomes a change of framing (see *genre-registers*, the bond register).
 - **Lengthen the ladder.** The pleasure lies between rungs 1 and 4 of discovery, and between the first title and the throne: those stretches are split into **more small rungs**, each partial recognition a scene.
 - **Don't complete it until the next engine is there.** The coronation is structurally an ending: keep it loaded and spend it when what comes after is already ready.
 - **Reopen the shadow on another axis.** She's queen **of one thing**, not of all: there's a domain, a place, a world where he's the unknown again and she starts gathering traces once more.
@@ -350,7 +350,7 @@ Between one rung of her rise and the next, at least once **she says no** — to 
 
 ## 47. Danger on her and the last-minute rescue
 
-**It doesn't contradict the rule that in the dark nobody arrives at the last instant** (`general-corrections.md`): that applies to chance and to the narrator's mercy — the spared victim, the threat that dissolves on its own, the third party passing by. Here **the protagonist is present and acts**, and the rescue is his power paying.
+**It doesn't contradict the rule that in the dark nobody arrives at the last instant** (*general-corrections*): that applies to chance and to the narrator's mercy — the spared victim, the threat that dissolves on its own, the third party passing by. Here **the protagonist is present and acts**, and the rescue is his power paying.
 
 Something is about to take from him the person he raised, there's an instant in which she's **really lost**, and he intervenes showing a face of his power not yet seen. **Six beats, all mandatory:**
 

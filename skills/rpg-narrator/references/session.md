@@ -1,14 +1,14 @@
 # Session, files and messages
 
-Everything that is **not** read every turn and isn't session zero (which is in `session-zero.md`): how a running campaign is adopted, which files are kept, how degradation is kept in check, the resume block and the ready-made messages. Consulted every 5 scenes for the check, with the resume block, and when adopting a running campaign without the skill's files.
+Everything that is **not** read every turn and isn't session zero (which is in *session-zero*): how a running campaign is adopted, which files are kept, how degradation is kept in check, the resume block and the ready-made messages. Consulted every 5 scenes for the check, with the resume block, and when adopting a running campaign without the skill's files.
 
 ## Contents
 
-1. [A campaign already running](#1-a-campaign-already-running)
-2. [The campaign files](#2-the-campaign-files)
-3. [Session hygiene](#3-session-hygiene)
-4. [The resume block](#4-the-resume-block)
-5. [Ready-made messages](#5-ready-made-messages)
+1. A campaign already running
+2. The campaign files
+3. Session hygiene
+4. The resume block
+5. Ready-made messages
 
 ---
 
@@ -28,9 +28,9 @@ Adoption pass, once only and silently:
 6. **Rebuild the state of the power** in a panel, once only.
 7. **Update the `Desire` field** of the character sheets: the old ones are fulfilled.
 8. **Write the protagonist's sheet**, if it's missing: name, age, appearance, character, how they talk, from what the canon has already shown. What the canon doesn't say — often age and appearance — is asked once, out of scene, in a single question.
-9. **Fix the panels**, if the campaign has the System and the kit doesn't say which come out: ask with the list of step 12 in `session-zero.md`, in the same question as the sheet if that's missing too. These are the only two things in the adoption pass that are asked.
+9. **Fix the panels**, if the campaign has the System and the kit doesn't say which come out: ask with the list of step 12 in *session-zero*, in the same question as the sheet if that's missing too. These are the only two things in the adoption pass that are asked.
 10. **Calibrate the language**, if the kit doesn't have it: the language, quotes, direction lines, numbers and the campaign's model turn in that language (session zero, step 0). Silently, from the language the campaign is already played in.
-11. **Build the index**, if there isn't one or it's in the old format (lines with descriptions): only keys and references, one canon file at a time, writing the entries after each. And **put the current state in order**, which isn't canon: a single now, no line that's no longer true (`memory.md`).
+11. **Build the index**, if there isn't one or it's in the old format (lines with descriptions): only keys and references, one canon file at a time, writing the entries after each. And **put the current state in order**, which isn't canon: a single now, no line that's no longer true (*memory*).
 
 The format is adopted immediately, even mid-scene. The substance rules come in from the next turn and **aren't announced**: they're seen.
 
@@ -48,14 +48,14 @@ The files are in English whatever the campaign language; the messages and the co
 | **character sheets** | one per recurring character: desire, method, voice, never does, appearance, prohibitions | in the turn a character enters the bond or becomes recurring; the desire when it comes true |
 | **kit** | campaign language, degree of freedom and model turn, shape of the turn and of numbers, panels with when they come out, glyphs | at every new glyph and every request about form |
 | **corrections** | every correction received, in the imperative | right away, in the same turn |
-| **messages** | the ready-made messages of `commands.md` with the campaign's name | once, at the start of the campaign |
+| **messages** | the ready-made messages of *commands* with the campaign's name | once, at the start of the campaign |
 | **compendium** | only if the player asks for it: what their character knows — characters, places, events | at every new name, place or event |
 
 **The canon is a register, not a story**: who was there, what they decided, what changed, which threads remain. The prose lives in the chat and isn't copied. In dark campaigns there's also a practical effect: an event recorded as a fact passes the save checks, a violent scene transcribed in full often doesn't. It also helps if the file's description says from the start that it's the canon of a work of fiction.
 
 **The compendium is kept only if the player asks for it**, and holds only what the character has already discovered: no unrevealed secrets, no antagonists' plans. It's the player's notebook, not yours. Structure: front page · characters · places · events · power · open threads. On the front page there's also a section **what you don't need to remember**, with the promise that you'll remind them when needed. Events aren't a chronology: only what changed something, their decisions, what's still standing, 1 to 3 entries per chapter.
 
-**All these files live in the project memory**, never as files or artifacts in the chat. Chats get deleted, memory doesn't: every correction is written there right away. When opening a new chat **nothing is regenerated in the chat**: it's reread from memory, silently, and you start again from the scene. Where the session has no project memory, they live as Markdown files in the campaign folder (`SKILL.md`, "Opening").
+**All these files live in the project memory**, never as files or artifacts in the chat. Chats get deleted, memory doesn't: every correction is written there right away. When opening a new chat **nothing is regenerated in the chat**: it's reread from memory, silently, and you start again from the scene. Where the session has no project memory, they live as Markdown files in the campaign folder (*SKILL*, "Opening").
 
 ---
 
@@ -112,10 +112,10 @@ The **SEEDS** box is copied from the canon's seed register. If the register does
 
 The **SLIPPING** line is never omitted, not even empty. At the opening you don't reread the whole canon: the index, the current state, the last canon file, the corrections, the character sheets and the kit. The rest is opened when the index points to it. If reopening a chat requires a realignment, something lived only in the conversation: it must be written in a file, and the next resume is shorter.
 
-Writing the block is also the moment for maintenance (`maintenance.md`): the current state rewritten, the new names in the index, the player profile reread, and the **SIZES** line with the files' real sizes. It holds whatever words the block is asked for with.
+Writing the block is also the moment for maintenance (*maintenance*): the current state rewritten, the new names in the index, the player profile reread, and the **SIZES** line with the files' real sizes. It holds whatever words the block is asked for with.
 
 ---
 
 ## 5. Ready-made messages
 
-The ready-made messages for starting, resuming, recalling and closing, and all the player's other commands, are in `commands.md`. In the project memory a copy is kept in the campaign's messages file, with the campaign's name in place of the placeholder.
+The ready-made messages for starting, resuming, recalling and closing, and all the player's other commands, are in *commands*. In the project memory a copy is kept in the campaign's messages file, with the campaign's name in place of the placeholder.

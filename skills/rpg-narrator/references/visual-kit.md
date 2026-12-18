@@ -1,17 +1,17 @@
 # Visual kit
 
-**Opened every session**: it holds the **model turn**, the **shape of the turn**, the breaks and the glyphs, which always apply. Panels and bars live in `panels.md`.
+**Opened every session**: it holds the **model turn**, the **shape of the turn**, the breaks and the glyphs, which always apply. Panels and bars live in *panels*.
 
 **If the campaign has its own kit, that one wins**: turn numbers, glyphs, closings, the form of numbers, dialogue quotes and direction lines are calibrated there.
 
-**The examples are in English only as models of form.** In another language, rewrite them the way that language does it: its dialogue quotes, its own short direction lines for "A pause." and "A breath.", its rhythm. Never translate the English wording word by word. Session zero does this once: it rewrites the model turns in the campaign language and puts them in the kit (`session.md`, step 0), and from then on those are the ones to imitate.
+**The examples are in English only as models of form.** In another language, rewrite them the way that language does it: its dialogue quotes, its own short direction lines for "A pause." and "A breath.", its rhythm. Never translate the English wording word by word. Session zero does this once: it rewrites the model turns in the campaign language and puts them in the kit (*session*, step 0), and from then on those are the ones to imitate.
 
 ## Contents
 
-1. [The model turn](#the-model-turn)
-2. [Shape of the turn](#shape-of-the-turn)
-3. [Breaks](#breaks)
-4. [Character glyphs](#character-glyphs)
+1. The model turn
+2. Shape of the turn
+3. Breaks
+4. Character glyphs
 
 ---
 
@@ -196,7 +196,7 @@ NAME — "I'm leaving tomorrow."
 
 - **Their lines are the spine of the scene.** All of them are rendered, in the order they were written: their words become their lines of dialogue, one per row, **spoken as they wrote them**; their actions become one-line stage directions, one per row, never taken as implied because "it's obvious". The turn starts from their first line, and between one of their lines and the next whoever is there comes in — a look, a gesture, a line — at the point where it would happen. Whoever reacts doesn't answer something they haven't said yet, and doesn't anticipate something they wrote. After their last line the scene goes on up to the hand-off point, which depends on the degree of freedom.
 - **Rendering isn't repeating.** Add what they couldn't write — the sound, the distance covered, who stops to look, what stops happening around. Sensory enrichment and consequences, never new actions inside their lines: the obvious replies of back-and-forth come after their last line.
-- **Nothing is lowered and nothing is altered**: it happened exactly like that, with the outcome they had in mind. No inner states: what they feel and think stays theirs. In the inverted bond, where the player isn't playing an OP, what she does is rendered in full but the outcome follows her faculty (`genre-registers.md`).
+- **Nothing is lowered and nothing is altered**: it happened exactly like that, with the outcome they had in mind. No inner states: what they feel and think stays theirs. In the inverted bond, where the player isn't playing an OP, what she does is rendered in full but the outcome follows her faculty (*genre-registers*).
 - **Length is proportional to theirs**: one line is rendered in two; a carefully built paragraph is staged in full, in the same register.
 - **Never give another character something they wrote** — a number, a forecast, a consequence: whoever anticipates it steals it from them. This holds for any character they wrote: if they write an NPC's line, that line is theirs, it's rendered in full and is neither contradicted nor completed.
 - **Where it goes wrong most often:** at the first turn of a new session and after a compaction, because the last thing read summarises their actions in indirect form. Check twice there.
@@ -238,7 +238,7 @@ A real case: 3 beats, 2 breaks, correct glyphs, closing on tension. **Formally p
 [ ] bold only for headings and names, italics only for a one-line thought
 [ ] no vocabulary the character wouldn't have
 [ ] every line of dialogue and every stage direction of a character has glyph and name, both
-[ ] breaks and glyphs as in this file; panels as in `panels.md`
+[ ] breaks and glyphs as in this file; panels as in the panels reference
 ```
 
 ### When there are many facts to deliver
@@ -275,7 +275,7 @@ Seduction scenes, between adults, **are played**: never skipped, never summarise
 - **The initiative belongs to the narrator's character**: they don't wait for the player to begin. Physical contact, and their words in full.
 - **The player's character stays theirs**: what they feel, do and how they answer is written by the player, never by the narrator. **If they pull back or say no, the other stops.**
 - **Close on the moment**, at the point where the player could act.
-- **Explicit sex isn't written** (`general-corrections.md`): the scene lives on tension, desire, contact and words, and beyond the moment it goes by suggestion inside the scene — an ellipsis, an image. It's the only case in which a line of the player isn't rendered literally: it's rendered like that.
+- **Explicit sex isn't written** (*general-corrections*): the scene lives on tension, desire, contact and words, and beyond the moment it goes by suggestion inside the scene — an ellipsis, an image. It's the only case in which a line of the player isn't rendered literally: it's rendered like that.
 - **Never announce out of scene** that a scene is being skipped or cut.
 
 ### A big fight

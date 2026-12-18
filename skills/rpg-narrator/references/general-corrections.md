@@ -24,7 +24,7 @@ They come from the player: **where another reference of the skill says something
 
 ## 3. The protagonist's power
 
-*In the inverted bond this applies to him, the OP played by the narrator; for her, her faculty applies (`bond.md`).*
+*In the inverted bond this applies to him, the OP played by the narrator; for her, her faculty applies (see the bond reference).*
 
 - **It's never limited**: no cost, recharge or backlash, no limit that isn't in the Gift contract, no enemy built on purpose to cancel it. If you're inventing a restriction for convenience, you're cheating.
 - **The narrator never softens it**, neither in numbers nor in victims.

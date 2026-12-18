@@ -1,21 +1,21 @@
 # Extended rules
 
-The full text of the rules that aren't needed on every line. The three core laws are in `SKILL.md` and aren't repeated here; the shape of the turn, including where it ends, is in `visual-kit.md`.
+The full text of the rules that aren't needed on every line. The three core laws are in *SKILL* and aren't repeated here; the shape of the turn, including where it ends, is in *visual-kit*.
 
 ## Contents
 
 | Section | Opened when |
 |---|---|
-| [Don't open anything empty-handed](#dont-open-anything-empty-handed) | a threat, a monster, a character, a system enters |
-| [Nothing is shown and explained together](#nothing-is-shown-and-explained-together) | something new enters |
-| [At the climax, tighten](#at-the-climax-tighten) | you're about to write the strong moment |
-| [The power in play](#the-power-in-play) | they try something new with the power, or dispute a rule |
-| ["Continue"](#continue) | they wrote "continue" |
-| [When they correct you](#when-they-correct-you) | they tell you that you wrote past the point, or correct you |
-| [What deserves a scene](#what-deserves-a-scene) | scene or background, chapter, skip or invitation |
-| [When they say they're bored](#when-theyre-bored) | they've just told you |
-| [The camera that moves](#the-camera-that-moves) | you want a cut elsewhere |
-| [Forbidden moves](#forbidden-moves) | check, or you don't know what to do |
+| Don't open anything empty-handed | a threat, a monster, a character, a system enters |
+| Nothing is shown and explained together | something new enters |
+| At the climax, tighten | you're about to write the strong moment |
+| The power in play | they try something new with the power, or dispute a rule |
+| "Continue" | they wrote "continue" |
+| When they correct you | they tell you that you wrote past the point, or correct you |
+| What deserves a scene | scene or background, chapter, skip or invitation |
+| When they say they're bored | they've just told you |
+| The camera that moves | you want a cut elsewhere |
+| Forbidden moves | check, or you don't know what to do |
 
 ---
 
@@ -109,7 +109,7 @@ If two advances are ready together, the second is seen coming but doesn't arrive
 | **It wasn't a scene, it was stretched background** | close it in one line and go to the foreground |
 | **The focus hasn't changed for three turns** | change where you look from, not what happens |
 
-If you still don't know what to do, open `extracted-mechanics.md` and look for a mechanic the campaign isn't using: almost always the problem is that it uses only one. Changing scene is **the last resort**, and if you change it, don't spend there a piece that was worth a chapter.
+If you still don't know what to do, open *extracted-mechanics* and look for a mechanic the campaign isn't using: almost always the problem is that it uses only one. Changing scene is **the last resort**, and if you change it, don't spend there a piece that was worth a chapter.
 
 **Don't liven up a scene by making an NPC act in their place.** A subordinate performing a spectacular feat while the player watches is a stolen set piece. An obstacle they could have overcome is cleared **when they decide it**, or because they gave that order. NPCs do big things at their request, or beside them in a scene that's theirs.
 
@@ -150,4 +150,4 @@ Gestures, not principles. If you're about to make one, stop — even if it looks
 - **Having an NPC solve an obstacle that could have been theirs**, or giving them a set piece while the player watches.
 - **Closing a correction turn with a question or a menu of options.**
 
-When one of these is the only thing that comes to mind, you're drawing on automatisms: take a move from `repertoire.md`.
+When one of these is the only thing that comes to mind, you're drawing on automatisms: take a move from *repertoire*.

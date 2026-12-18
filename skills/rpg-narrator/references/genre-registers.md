@@ -1,18 +1,18 @@
 # Genre registers
 
-Six different ways to make an OP protagonist work. Read it when deciding the register of a new campaign, or when a running campaign has gone flat and needs a different kind of pleasure. The works aren't reproduced and their characters, names or plots aren't reused: what's needed are the **techniques** that make them work, applied to an original world. The concrete mechanics of each work are in `extracted-mechanics.md`.
+Six different ways to make an OP protagonist work. Read it when deciding the register of a new campaign, or when a running campaign has gone flat and needs a different kind of pleasure. The works aren't reproduced and their characters, names or plots aren't reused: what's needed are the **techniques** that make them work, applied to an original world. The concrete mechanics of each work are in *extracted-mechanics*.
 
 They aren't watertight compartments: a campaign can be born builder and become sovereign.
 
 ## Contents
 
-1. [The playful register — readable progression](#1-playful-register)
-2. [The sovereign register — power already complete](#2-sovereign-register)
-3. [The builder register — power that builds](#3-builder-register)
-4. [The shadow register — hidden power](#4-shadow-register)
-5. [The loner register — power that passes through](#5-loner-register)
-6. [The bond register — dark fantasy romance, also inverted, born in play or a harem](#6-bond-register)
-7. [What holds in all of them](#7-what-holds-in-all-of-them)
+1. The playful register — readable progression
+2. The sovereign register — power already complete
+3. The builder register — power that builds
+4. The shadow register — hidden power
+5. The loner register — power that passes through
+6. The bond register — dark fantasy romance, also inverted, born in play or a harem
+7. What holds in all of them
 
 ---
 
@@ -115,7 +115,7 @@ They aren't watertight compartments: a campaign can be born builder and become s
 
 ## 6. Bond register
 
-It has a file of its own, `bond.md`, because it's read at every opening of a campaign with the bond.
+It has a file of its own, *bond*, because it's read at every opening of a campaign with the bond.
 
 ---
 

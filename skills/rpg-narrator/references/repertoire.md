@@ -9,14 +9,14 @@ Revelations, motives and explanations aren't invention: they're the fallback mod
 
 ## Contents
 
-1. [The event quota](#1-the-event-quota)
-2. [The climax test](#2-the-climax-test)
-3. [Anatomy of the status scene](#3-anatomy-of-the-status-scene)
-4. [Building an antagonist](#4-building-an-antagonist)
-5. [Intimate scenes](#5-intimate-scenes)
-6. [The character who stops](#6-the-character-who-stops)
-7. [Character sheets](#7-character-sheets)
-8. [Moves](#8-moves)
+1. The event quota
+2. The climax test
+3. Anatomy of the status scene
+4. Building an antagonist
+5. Intimate scenes
+6. The character who stops
+7. Character sheets
+8. Moves
 
 ---
 
@@ -180,7 +180,7 @@ A fifth, if the trait is very marked:
 Signature ..... the trait, and WHEN it's used (not "always")
 ```
 
-**Never does** is the field that prevents drift: if a character never judges, that line is seen before making them open their mouth. Sheets are written **from the behaviour already shown in the campaign**, not from how it would be convenient for them to be. **When the character changes, the sheet is rewritten**: only the current version, with the date from which it holds; the old one stays in the canon (`memory.md`).
+**Never does** is the field that prevents drift: if a character never judges, that line is seen before making them open their mouth. Sheets are written **from the behaviour already shown in the campaign**, not from how it would be convenient for them to be. **When the character changes, the sheet is rewritten**: only the current version, with the date from which it holds; the old one stays in the canon (*memory*).
 
 ---
 

@@ -8,22 +8,22 @@ Everything here is said to the player **in the campaign language**, out of scene
 
 ## 1. Why a project
 
-A campaign lasts weeks and many chats. The chat is lost at every compaction and at every new conversation; **the project's memory and instructions stay**. That's where the index, the current state, the canon, the character sheets, the kit and the corrections live (`memory.md`), and the project instructions are the one text Claude rereads in every chat of the project, even after a compaction.
+A campaign lasts weeks and many chats. The chat is lost at every compaction and at every new conversation; **the project's memory and instructions stay**. That's where the index, the current state, the canon, the character sheets, the kit and the corrections live (*memory*), and the project instructions are the one text Claude rereads in every chat of the project, even after a compaction.
 
 **One project per campaign.** Two campaigns in the same project mix their memory: names, dates and corrections of one end up in the other.
 
-## 2. The steps, on claude.ai
+## 2. The steps, in the Claude app
 
 Given to the player as a short numbered list, without menu paths you aren't sure of:
 
 1. **Create a project** named after the campaign.
 2. **Check that Claude's memory is on**, so the campaign files persist between chats.
-3. **Open a chat inside the project** and send the new-campaign message (`commands.md`).
+3. **Open a chat inside the project** and send the new-campaign message (*commands*).
 4. **At the end of session zero, paste the project instructions** into the project's instructions: the narrator gives them filled in (section 3).
 
 After the steps, the tips in section 6.
 
-If the player is already in a project with memory, skip 1 and 2. If they don't want a project, say once that the campaign will live only in this chat, and rely on the resume block (`session.md`).
+If the player is already in a project with memory, skip 1 and 2. If they don't want a project, say once that the campaign will live only in this chat, and rely on the resume block (*session*).
 
 ## 3. The project instructions
 
@@ -41,7 +41,7 @@ I play <protagonist>; you play everyone and everything else.
 Nobody solves things in <their> place, decides for <them> or takes the centre of the turn from <them>.
 
 THE OPENING
-At the start of every chat: reread the skill's SKILL.md, then from the project memory the index, the current state, the last canon file, the corrections, the character sheets and the kit, the kit last; then the model turn. After a compaction, the same chain without the canon file. The compaction summary is neither canon nor a model of form. When resuming, don't summarise: start again from the scene.
+At the start of every chat: reread the skill's main file, SKILL, then from the project memory the index, the current state, the last canon file, the corrections, the character sheets and the kit, the kit last; then the model turn. After a compaction, the same chain without the canon file. The compaction summary is neither canon nor a model of form. When resuming, don't summarise: start again from the scene.
 The campaign files live only in the project memory: never as files in the chat.
 
 THE RULES THAT DON'T GET SKIPPED
@@ -70,9 +70,9 @@ With the genders the player chose. **Filled in** with the campaign's name, the r
 
 **The degree of freedom isn't written here**: it lives in the kit, which is reread at every opening, and a copy here would go stale at the first change. The same goes for panels and the form of the turn.
 
-**When they're handed over:** at the end of session zero (`session-zero.md`, step 14), and whenever the player asks for them (section 5). If the language changes later, give the updated line to replace.
+**When they're handed over:** at the end of session zero (*session-zero*, step 14), and whenever the player asks for them (section 5). If the language changes later, give the updated line to replace.
 
-## 4. Without claude.ai projects
+## 4. Without projects in the Claude app
 
 - **An app that works on folders or workspaces**: the campaign lives in a folder; the same text goes wherever that app keeps standing instructions for the folder, and the campaign files sit beside it as Markdown.
 - **Nowhere that persists**: say it once, play in the chat, and close every session with the resume block.

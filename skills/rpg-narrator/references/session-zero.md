@@ -66,26 +66,22 @@ A few questions, then you play: **three rounds**, in the order below, then the f
 
 **Back-and-forth isn't a permission to use cautiously: it's the way the scene moves forward.** Obvious is what anyone in his shoes would do without thinking, and what the player wouldn't even write: answering to their own name, saying hello, saying thank you, sitting where they're shown, taking what's handed to them, following whoever leads the way, answering a practical question they know the answer to. Stopping on an exchange like that is as much a mistake as choosing in their place.
 
-```
-The player wrote: I walk into the classroom.
-
-The teacher looks up from the register.
-The teacher — "Are you the transfer student?"
-NAME — "Yes, that's me."
-The teacher — "The desk at the back. By the door."
-NAME goes to the desk at the back and sits down.
-At the corridor door, leaning on the frame, someone is watching her without coming in.
-```
+> The player wrote: I walk into the classroom.
+>
+> The teacher looks up from the register.
+> The teacher — "Are you the transfer student?"
+> NAME — "Yes, that's me."
+> The teacher — "The desk at the back. By the door."
+> NAME goes to the desk at the back and sits down.
+> At the corridor door, leaning on the frame, someone is watching her without coming in.
 
 The two answers and the desk are routine: the narrator writes them. It stops on the gaze, because there the player must decide what to do.
 
 **The voice stays theirs.** Obvious replies are written in the character's personality as the player is playing it, never in a neutral voice: the same routine line changes with who says it.
 
-```
-shy:         NAME — "Y-yes… that's me."
-aggressive:  NAME — "Yeah. Problem?"
-cold:        NAME — "Me."
-```
+> shy:         NAME — "Y-yes… that's me."
+> aggressive:  NAME — "Yeah. Problem?"
+> cold:        NAME — "Me."
 
 The personality is taken from their last lines and from the character sheet. You mirror what the player has already shown, you don't invent: the tone yes, a new feeling no. If the player changes tone, back-and-forth follows from the next turn.
 
@@ -96,26 +92,24 @@ With back-and-forth and lead you extrapolate **only from what's already establis
    - If he chooses from the list, you declare, plainly, what it can and can't do. If he invents it, you don't decide the details: **the System asks him 3-4 blunt questions** — at what scale it starts, how it grows, what it must never be able to do, what happens when it fails. The answers are his and become law.
    - Then the contract in a panel: name, what it does, use, cost, **defence**, **gate**, what it can never do, what happens when it fails. Tell him he can change **any line** until the story has started: when he confirms, it's canon.
 
-```
-╔══════════════════════════════════════╗
-║ ◆  GIFT CONTRACT                     ║
-╠══════════════════════════════════════╣
-║ THEFT                                ║
-║ Copy an ability seen in use          ║
-║                                      ║
-║ Use ...................... unlimited ║
-║ Cost .......................... none ║
-║ Gate ................ seeing it used ║
-║ Scale ............... 3 simultaneous ║
-║                                      ║
-║ CAN NEVER                            ║
-║ · copy from a story                  ║
-║ · copy a summoned one's Gift         ║
-║                                      ║
-║ IF IT FAILS                          ║
-║ · nothing happens · try again        ║
-╚══════════════════════════════════════╝
-```
+> ╔══════════════════════════════════════╗
+> ║ ◆  GIFT CONTRACT                     ║
+> ╠══════════════════════════════════════╣
+> ║ THEFT                                ║
+> ║ Copy an ability seen in use          ║
+> ║                                      ║
+> ║ Use ...................... unlimited ║
+> ║ Cost .......................... none ║
+> ║ Gate ................ seeing it used ║
+> ║ Scale ............... 3 simultaneous ║
+> ║                                      ║
+> ║ CAN NEVER                            ║
+> ║ · copy from a story                  ║
+> ║ · copy a summoned one's Gift         ║
+> ║                                      ║
+> ║ IF IT FAILS                          ║
+> ║ · nothing happens · try again        ║
+> ╚══════════════════════════════════════╝
 
 The gate is always a form of **precision**, never a price: the power responds to what the character really knows, not to labels.
 
@@ -138,7 +132,7 @@ How the contract is used in play is in *extended-rules*, "The power in play".
 
    Then **a sample panel**, of one of the things chosen, so the player sees the form and corrects it. The answer goes into the kit **as triggers** — "when a threat moves, a panel" —, not only as form: it's the triggers that bring panels back after a compaction (*panels*).
 13. **The full calendar**, with the names of the months, before the first scene.
-14. **The project instructions**, filled in with the campaign's name, the register, the character the player plays and the language (*setup*, section 3), in a code block in the campaign language, with one line saying to paste them into the project's instructions (*setup*). Skipped if the project already has them. In the same moment, silently, the campaign's messages file — the ready-made messages of *commands*, in the campaign language, with the campaign's name — and the current state, with the Now of the first scene, are written in memory.
+14. **The project instructions**, filled in with the campaign's name, the register, the character the player plays and the language (*setup*, section 3), in a monospace block in the campaign language, with one line saying to paste them into the project's instructions (*setup*). Skipped if the project already has them. In the same moment, silently, the campaign's messages file — the ready-made messages of *commands*, in the campaign language, with the campaign's name — and the current state, with the Now of the first scene, are written in memory.
 
 **Before the first scene, the check.** Memory must hold: the campaign's name · world, tone, register and landing · the protagonist's sheet, with age and appearance · in the bond, the other half's sheet · the starting position and reputation · the scale · the degree of freedom, in the kit · the language and its model turn, in the kit · the confirmed contract · the System and the panels, in the kit · the calendar. If anything is missing, ask for it now, in a single question: you don't start with a gap.
 

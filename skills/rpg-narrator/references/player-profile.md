@@ -6,13 +6,11 @@ A file in the canon (or in memory, if it holds across several campaigns) that re
 
 ## How it's made
 
-```
-CONSTANT       almost always — this is where the ground is prepared
-RECURRING      often, not always — an open possibility, not a forecast
-ONCE           with the circumstance beside it
-SCENES THEY SEEK
-WHAT BORES THEM
-```
+> CONSTANT       almost always — this is where the ground is prepared
+> RECURRING      often, not always — an open possibility, not a forecast
+> ONCE           with the circumstance beside it
+> SCENES THEY SEEK
+> WHAT BORES THEM
 
 Every entry **rests on a fact that happened**, not on an impression: *"asked for the exact requirements before starting"*, not *"is methodical"*.
 
@@ -30,12 +28,10 @@ Every entry **rests on a fact that happened**, not on an impression: *"asked for
 
 When something big is about to arrive — a threat, a person, an event they didn't ask for — look at the profile and think of **two or three ways they're likely to face it**, each with the outcome already decided:
 
-```
-If he goes in person ..... <outcome, and what it costs>
-If he sends someone ...... <different outcome, not worse>
-If he lets it run ........ <the landing shifts, doesn't vanish>
-If he goes around it ..... <succeeds, and the world changes elsewhere>
-```
+> If he goes in person ..... <outcome, and what it costs>
+> If he sends someone ...... <different outcome, not worse>
+> If he lets it run ........ <the landing shifts, doesn't vanish>
+> If he goes around it ..... <succeeds, and the world changes elsewhere>
 
 Only the threat's landing goes into the canon; the roads remain a note of the narrator's and **aren't shown to the player**. Three rules keep them honest:
 

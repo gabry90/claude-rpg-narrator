@@ -10,28 +10,24 @@ The phrases the player can write, grouped by moment, with what the narrator does
 
 **New campaign:**
 
-```
-New campaign with the rpg-narrator skill.
-Run session zero — also ask me what the campaign is called —
-then open the first scene right away.
-```
+> New campaign with the rpg-narrator skill.
+> Run session zero — also ask me what the campaign is called —
+> then open the first scene right away.
 
 The narrator runs session zero in three rounds (*session-zero*), hands over the project instructions and opens the first scene in the same message.
 
 If the player already knows what they want, they fix it right away and skip the related questions:
 
-```
-New campaign with the rpg-narrator skill.
-Language: <the language to play in>.
-Register: <playful · sovereign · builder · shadow · loner · bond>.
-If it's the bond, I play: <the OP · the other half, the inverted bond>, and the genders: <...>.
-Tone: <...>. Landing: <justice · pragmatic price · no mercy>.
-Responsibility scale: <alone · band · city · domain · empire>.
-Degree of freedom: <hold · back-and-forth · lead>.
-System: <no · yes, showing: threats, the world changing, acquisitions…>.
-Protagonist: <name, age, appearance, character>.
-Ask me the rest, then open the first scene right away.
-```
+> New campaign with the rpg-narrator skill.
+> Language: <the language to play in>.
+> Register: <playful · sovereign · builder · shadow · loner · bond>.
+> If it's the bond, I play: <the OP · the other half, the inverted bond>, and the genders: <...>.
+> Tone: <...>. Landing: <justice · pragmatic price · no mercy>.
+> Responsibility scale: <alone · band · city · domain · empire>.
+> Degree of freedom: <hold · back-and-forth · lead>.
+> System: <no · yes, showing: threats, the world changing, acquisitions…>.
+> Protagonist: <name, age, appearance, character>.
+> Ask me the rest, then open the first scene right away.
 
 He still proposes the power, and can change any line of the contract until the story has started: it's the only window in which it can be done.
 
@@ -42,25 +38,21 @@ He still proposes the power, and can change any line of the contract until the s
 
 **With the resume block:**
 
-```
-Let's resume <campaign> with the rpg-narrator skill.
-Reread the opening chain from the project memory,
-then start again from the scene. Don't summarise anything.
-
-<resume block>
-```
+> Let's resume <campaign> with the rpg-narrator skill.
+> Reread the opening chain from the project memory,
+> then start again from the scene. Don't summarise anything.
+>
+> <resume block>
 
 **Without the resume block:**
 
-```
-Let's resume <campaign> with the rpg-narrator skill.
-Reread from the project memory the index, the current state,
-the last canon file, the corrections, the character sheets and the kit.
-Do the adoption pass for a running campaign: don't touch
-anything that already happened and don't announce anything to me.
-Start again from the scene where we were, without summaries.
-At the end of the session prepare the resume block for me.
-```
+> Let's resume <campaign> with the rpg-narrator skill.
+> Reread from the project memory the index, the current state,
+> the last canon file, the corrections, the character sheets and the kit.
+> Do the adoption pass for a running campaign: don't touch
+> anything that already happened and don't announce anything to me.
+> Start again from the scene where we were, without summaries.
+> At the end of the session prepare the resume block for me.
 
 If the previous chat was deleted there's no need to add anything: the files are in the project memory, not in the chat. Before the first turn the narrator does the opening maintenance (*memory*).
 
@@ -77,31 +69,23 @@ If the previous chat was deleted there's no need to add anything: the files are 
 
 ## 4. When something slips
 
-```
-Reread the corrections, the kit and the model turn.
-```
+> Reread the corrections, the kit and the model turn.
 
 For form that slips: glyphs, beats, back-and-forth, panels. The rule isn't re-explained.
 
-```
-Check the index.
-```
+> Check the index.
 
 When it gets a past fact wrong. If it happens again soon after, close the session.
 
 ## 5. Closing
 
-```
-Let's stop here. Prepare the resume block for me.
-```
+> Let's stop here. Prepare the resume block for me.
 
 To be sent before stopping, not at the next opening. With the block the narrator puts the memory back in order and adds the **SIZES** line with the files' real sizes (*maintenance*). It holds whatever words it's asked for with.
 
 ## 6. The project
 
-```
-Review the project instructions against the skill and give them back corrected.
-```
+> Review the project instructions against the skill and give them back corrected.
 
 Even just "give me the project instructions": they're not copied back, they're reviewed and returned corrected, with one line for each change (*setup*, section 5).
 

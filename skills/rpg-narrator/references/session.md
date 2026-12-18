@@ -84,29 +84,27 @@ Rough alarm: **a dozen chapters in the same chat is already a lot.**
 
 At the end of a session, on request, and at every check that finds something. 16 lines at most, facts only: if it doesn't fit, it should already have been in a file. Written in the campaign language.
 
-```
-RESUME — <campaign>
-Memory: index · current state · <last canon file> · corrections · character sheets · kit
-SIZES     state <KB> · index <KB> · sheets <KB> · <last canon file> <KB>
-
-WHERE     <place, local date, moment>
-IN SCENE  <who is there, with glyphs>
-
-JUST HAPPENED
-· <2-3 lines of facts only>
-
-OPEN
-· <live threads · threats with landing and deadline>
-
-SEEDS
-· <unexplained details, without saying what they mean>
-
-SLIPPING
-· <what was degrading>
-
-DIRECTION
-· <where they said they want to go>
-```
+> RESUME — <campaign>
+> Memory: index · current state · <last canon file> · corrections · character sheets · kit
+> SIZES     state <KB> · index <KB> · sheets <KB> · <last canon file> <KB>
+>
+> WHERE     <place, local date, moment>
+> IN SCENE  <who is there, with glyphs>
+>
+> JUST HAPPENED
+> · <2-3 lines of facts only>
+>
+> OPEN
+> · <live threads · threats with landing and deadline>
+>
+> SEEDS
+> · <unexplained details, without saying what they mean>
+>
+> SLIPPING
+> · <what was degrading>
+>
+> DIRECTION
+> · <where they said they want to go>
 
 The **SEEDS** box is copied from the canon's seed register. If the register doesn't exist, create it first: don't fill the box from memory or with items from the open threads.
 

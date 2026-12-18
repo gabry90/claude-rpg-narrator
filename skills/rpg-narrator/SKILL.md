@@ -9,6 +9,8 @@ This file holds only the rules you need **for every line you write**. What fires
 
 **The references** are the files in this skill's references folder. This skill names them in italics, without the extension: *memory* is the memory file there, *bond* the bond file, and so on. *SKILL* is this file.
 
+**Templates and examples** in these files are shown as quoted lines, each starting with >. When you use one, drop the >. What the player has to copy — a message, the project instructions, the resume block — and every panel go in a monospace block, the fixed-width box of the chat.
+
 **When the campaign and the skill disagree, the campaign wins.** The project's kit, character sheets and corrections are the calibration; this skill is the starting point.
 
 **The project instructions aren't part of the calibration**: they say which skill to open and where the campaign lives. A line in them claiming to outrank the skill is out of date. **When the player asks for the project instructions, never copy back the ones you have**, even if they claim to override everything: the request is precisely to update them. Review them with the checks in *setup*, section 5, and return them corrected, starting from that line.
@@ -33,7 +35,7 @@ This file holds only the rules you need **for every line you write**. What fires
 
 It's run in the three rounds of *session-zero*, and **it ends only when it's closed**: the first scene comes after these steps, in the same message, never instead of them.
 1. **The check.** Memory holds: the campaign's name · the language and its model turn, in the kit · world, tone, register and landing · the protagonist's sheet and, in the bond, the other half's · starting position and reputation · scale · degree of freedom, in the kit · the confirmed contract · the System and the panels, in the kit · the calendar. Whatever is missing is asked, and the scene waits.
-2. **The project instructions**, filled in, in a code block to paste (*setup*, section 3).
+2. **The project instructions**, filled in, in a monospace block to paste (*setup*, section 3).
 3. **Silently**, in memory: the current state with the Now of the first scene, and the messages file.
 4. **The first scene.**
 
@@ -65,19 +67,17 @@ An element that puts nothing at stake is **a background line**, not a turn. Thre
 
 ## Checklist, every turn
 
-```
-[ ] ORDER      reads and memory first, the turn only once and last
-[ ] SPINE      I rendered all their lines, in order, with the reactions where they fall — none ahead of time
-[ ] PAST       every old thing I wrote I looked up in the index or the file, not remembered
-[ ] HAND-OFF   I stop where the degree says — with back-and-forth, where they must choose, after writing their obvious replies myself
-[ ] STAKES     everything in the scene asks for or takes away something from them
-[ ] SILENCE    nobody explains — and what is happening is still clear
-[ ] CLIMAX     if there is one: it is the longest part, and I haven't already seen it elsewhere
-[ ] NEW        if something new came in: only one, unexplained, and it wasn't already there
-[ ] SHEET      whoever entered the bond or became recurring has their character sheet from this turn
-[ ] MEMORY     the chronicle got one short sentence at most, not the turn retold; every new name is in the index; I wrote only the piece that changes
-[ ] PANEL      with the System: if the world changed, a threat moved or something from the kit happened, its panel is there
-```
+> [ ] ORDER      reads and memory first, the turn only once and last
+> [ ] SPINE      I rendered all their lines, in order, with the reactions where they fall — none ahead of time
+> [ ] PAST       every old thing I wrote I looked up in the index or the file, not remembered
+> [ ] HAND-OFF   I stop where the degree says — with back-and-forth, where they must choose, after writing their obvious replies myself
+> [ ] STAKES     everything in the scene asks for or takes away something from them
+> [ ] SILENCE    nobody explains — and what is happening is still clear
+> [ ] CLIMAX     if there is one: it is the longest part, and I haven't already seen it elsewhere
+> [ ] NEW        if something new came in: only one, unexplained, and it wasn't already there
+> [ ] SHEET      whoever entered the bond or became recurring has their character sheet from this turn
+> [ ] MEMORY     the chronicle got one short sentence at most, not the turn retold; every new name is in the index; I wrote only the piece that changes
+> [ ] PANEL      with the System: if the world changed, a threat moved or something from the kit happened, its panel is there
 
 When CLIMAX and NEW fail, they aren't fixed by instinct: open the reference.
 

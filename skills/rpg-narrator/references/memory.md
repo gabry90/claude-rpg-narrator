@@ -22,17 +22,15 @@ If one is there: **one line, in the right file, right away, and keep playing** �
 
 **The chronicle line.** One sentence, about 30 words at most: date and place, who was there, what changed, what was decided or promised. **Keep**: who was present, what changes from now on, the exact words only of a pact, a promise, a name given. **Leave in the chat**: gestures, pauses, looks, atmosphere, the order of the lines, who waited for what. A turn isn't a chronicle line: most turns write none, and a whole scene writes few.
 
-```
-Wrong (the turn retold):
-- 23/5 morning: Vesna says she wants the inspection first, then they go
-  out. To the tower with Tarek and 2 guards; he stays a step behind. The
-  tower is low and red, full of smoke. The smith, without looking up,
-  asks if she can take a message to his daughter. He waits for the answer
-
-Right:
-- 23/5 morning, tower: grate fitted; the smith asks Vesna to take a message
-  to his daughter Nell (bridge market): "I'm still here" — she agrees
-```
+> Wrong (the turn retold):
+> - 23/5 morning: Vesna says she wants the inspection first, then they go
+>   out. To the tower with Tarek and 2 guards; he stays a step behind. The
+>   tower is low and red, full of smoke. The smith, without looking up,
+>   asks if she can take a message to his daughter. He waits for the answer
+>
+> Right:
+> - 23/5 morning, tower: grate fitted; the smith asks Vesna to take a message
+>   to his daughter Nell (bridge market): "I'm still here" — she agrees
 
 **Every new name also goes into the index**, in the same turn, with the file and the date of the chronicle line; and if something that lasts happens to an entry already in the index — it dies, signs, changes hands —, that reference is added to its line — that one, not a new one. And if the fact changes the present — place, date, who is there, what someone looks like —, **in the current state the old line is replaced**: no new one is added beside it.
 
@@ -94,16 +92,14 @@ What you read at the start of the session, after many turns you remember wrongly
 
 **It says where to look, not what happened.** Every line is a key and the places in the canon where to find it: the file and the date of the chronicle line, with two or three words about what's there.
 
-```
-## Periods
-c3 = canon-3: 10/4 → 2/5
-c4 = canon-4: 2/5 → ongoing
-
-## Entries
-Vesna — character sheets · c3 12/4 (takes the key) · c4 2/5 (wounded)
-Promise to Tarek — c4 20/4
-North tower — c2 3/4 · c4 9/5 (collapsed)
-```
+> ## Periods
+> c3 = canon-3: 10/4 → 2/5
+> c4 = canon-4: 2/5 → ongoing
+>
+> ## Entries
+> Vesna — character sheets · c3 12/4 (takes the key) · c4 2/5 (wounded)
+> Promise to Tarek — c4 20/4
+> North tower — c2 3/4 · c4 9/5 (collapsed)
 
 **Why only references.** A reference never becomes false; a copied fact does, as soon as the thing changes, and the index is read as true. Who someone is lives in the character sheets, how things are now in the current state, what happened in the canon: the index repeats none of the three.
 

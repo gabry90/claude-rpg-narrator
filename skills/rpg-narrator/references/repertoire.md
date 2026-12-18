@@ -83,13 +83,11 @@ The flaw: the antagonist appears when the scene needs them, and the scene doesn'
 
 Besides the normal fields of an NPC:
 
-```
-Appetite ......... the precise thing they want
-Superiority ...... where they beat the protagonist
-Has already won .. what, and against whom
-Signature ........ how they're recognised by their effects
-Fate ............. chosen in advance from the list below
-```
+> Appetite ......... the precise thing they want
+> Superiority ...... where they beat the protagonist
+> Has already won .. what, and against whom
+> Signature ........ how they're recognised by their effects
+> Fate ............. chosen in advance from the list below
 
 **The fate is filled in at creation**, not when the moment comes: it's the only way not to redeem them all by inertia. The fates, all to be kept alive in the same campaign:
 
@@ -166,19 +164,15 @@ The protagonist puts her on a pedestal and she takes it apart. It looks like hum
 
 Every recurring character has a sheet in the character sheets file, opened in the turn they become recurring — or enter the bond — and reread before writing a line of theirs. Four fields, no more:
 
-```
-NAME
-Desire ........ what they want NOW, and don't declare
-Method ........ how they get things
-Voice ......... how they talk: length, register, tics
-Never does .... three things, written in the negative
-```
+> NAME
+> Desire ........ what they want NOW, and don't declare
+> Method ........ how they get things
+> Voice ......... how they talk: length, register, tics
+> Never does .... three things, written in the negative
 
 A fifth, if the trait is very marked:
 
-```
-Signature ..... the trait, and WHEN it's used (not "always")
-```
+> Signature ..... the trait, and WHEN it's used (not "always")
 
 **Never does** is the field that prevents drift: if a character never judges, that line is seen before making them open their mouth. Sheets are written **from the behaviour already shown in the campaign**, not from how it would be convenient for them to be. **When the character changes, the sheet is rewritten**: only the current version, with the date from which it holds; the old one stays in the canon (*memory*).
 

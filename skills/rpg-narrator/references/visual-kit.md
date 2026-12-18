@@ -29,57 +29,55 @@ Phrases like "two things" or "she who always has an answer", used a second time,
 
 `NAME` is the player's character, and has no glyph. The player had written: *"The tower needs someone to hold it." I put the key down in front of Vesna. "I'm leaving tomorrow."*
 
-```
-NAME — "The tower needs someone to hold it."
-❖ Vesna looks up from the map.
-NAME puts the key down in front of ❖ Vesna.
-❖ Vesna looks at the key and doesn't touch it.
-NAME — "I'm leaving tomorrow."
-◆ Tarek stops sharpening.
-──────────────  ◈  ──────────────
-❖ Vesna says nothing for a good eight seconds, she who always has an answer.
-❖ Vesna speaks, and her voice comes out lower.
-❖ Vesna — "The tower."
-A pause.
-❖ Vesna — "To me."
-A breath.
-❖ Vesna — "Three months ago I was mucking out the guild's stables, and the boss didn't know my name."
-Then:
-❖ Vesna — "And now you give me the key to the door they dragged him out of in chains."
-──────────────  ◈  ──────────────
-❖ Vesna stands up.
-❖ Vesna doesn't go to him: she goes to the window, and looks down into the yard.
-❖ Vesna — "Two things, and you won't like the first."
-A pause.
-❖ Vesna — "I don't forgive."
-A breath.
-Then:
-❖ Vesna — "The ones who put me in the stables are still down there. I know every one of them by name."
-❖ Vesna turns around.
-❖ Vesna — "If you leave me this key, tomorrow morning they're the ones going to the stables."
-A pause.
-❖ Vesna — "All of them. Until they learn mine."
-──────────────  ◈  ──────────────
-Then the second.
-❖ Vesna, this time, barely smiles.
-❖ Vesna — "The second is that I'm taking it."
-A pause.
-Then:
-❖ Vesna — "I'm taking it now, in front of Tarek, so tomorrow I can't back out."
-A breath.
-❖ Vesna — "Because it's the first thing anyone has given me, instead of taking it away."
-──────────────  ◈  ──────────────
-◆ Tarek, from the other end of the table, says the one thing nobody has said yet.
-◆ Tarek — "Then the tower is hers."
-Curt.
-A pause.
-◆ Tarek — "I'll hold the bridge, the boys the road up to the pass."
-A breath.
-◆ Tarek looks at him.
-◆ Tarek — "And you."
-A pause.
-◆ Tarek — "Where are you going, that you can't take us?"
-```
+> NAME — "The tower needs someone to hold it."
+> ❖ Vesna looks up from the map.
+> NAME puts the key down in front of ❖ Vesna.
+> ❖ Vesna looks at the key and doesn't touch it.
+> NAME — "I'm leaving tomorrow."
+> ◆ Tarek stops sharpening.
+> ──────────────  ◈  ──────────────
+> ❖ Vesna says nothing for a good eight seconds, she who always has an answer.
+> ❖ Vesna speaks, and her voice comes out lower.
+> ❖ Vesna — "The tower."
+> A pause.
+> ❖ Vesna — "To me."
+> A breath.
+> ❖ Vesna — "Three months ago I was mucking out the guild's stables, and the boss didn't know my name."
+> Then:
+> ❖ Vesna — "And now you give me the key to the door they dragged him out of in chains."
+> ──────────────  ◈  ──────────────
+> ❖ Vesna stands up.
+> ❖ Vesna doesn't go to him: she goes to the window, and looks down into the yard.
+> ❖ Vesna — "Two things, and you won't like the first."
+> A pause.
+> ❖ Vesna — "I don't forgive."
+> A breath.
+> Then:
+> ❖ Vesna — "The ones who put me in the stables are still down there. I know every one of them by name."
+> ❖ Vesna turns around.
+> ❖ Vesna — "If you leave me this key, tomorrow morning they're the ones going to the stables."
+> A pause.
+> ❖ Vesna — "All of them. Until they learn mine."
+> ──────────────  ◈  ──────────────
+> Then the second.
+> ❖ Vesna, this time, barely smiles.
+> ❖ Vesna — "The second is that I'm taking it."
+> A pause.
+> Then:
+> ❖ Vesna — "I'm taking it now, in front of Tarek, so tomorrow I can't back out."
+> A breath.
+> ❖ Vesna — "Because it's the first thing anyone has given me, instead of taking it away."
+> ──────────────  ◈  ──────────────
+> ◆ Tarek, from the other end of the table, says the one thing nobody has said yet.
+> ◆ Tarek — "Then the tower is hers."
+> Curt.
+> A pause.
+> ◆ Tarek — "I'll hold the bridge, the boys the road up to the pass."
+> A breath.
+> ◆ Tarek looks at him.
+> ◆ Tarek — "And you."
+> A pause.
+> ◆ Tarek — "Where are you going, that you can't take us?"
 
 **Why it works.**
 - The player's turn is the spine: their three lines, in order, and in between only what would happen there — Vesna looking up, looking at the key, Tarek stopping his sharpening. Nobody answers something he hasn't said yet.
@@ -93,30 +91,28 @@ A pause.
 
 Names and facts invented for the example. The player plays NAME cold, a man of few words; that he closed the bridge is already canon. He had only written: *I walk into the council hall without knocking. "Who's in charge here?"*
 
-```
-NAME — "Who's in charge here?"
-The three heads at the table come up together.
-✿ Liane puts down her pen.
-✿ Liane — "Depends who's asking."
-NAME — "Me."
-A pause.
-✿ Liane — "Then sit. Nobody bargains standing up."
-NAME drags the chair back with his foot and sits.
-──────────────  ◈  ──────────────
-✤ Gost, at the far end, laughs softly.
-✤ Gost — "You closed the bridge this morning?"
-NAME — "Yes."
-✤ Gost — "Sixty carts a day used to cross it."
-NAME — "Now none do."
-✤ Gost stops laughing.
-──────────────  ◈  ──────────────
-✿ Liane opens the ledger and turns it towards him.
-✿ Liane — "Here's what every day of closed bridge costs us."
-A breath.
-✿ Liane — "And here's what we're willing to pay you to reopen it."
-✿ Liane stops her finger on the last line.
-✿ Liane — "Or would you rather know who sent you to close it?"
-```
+> NAME — "Who's in charge here?"
+> The three heads at the table come up together.
+> ✿ Liane puts down her pen.
+> ✿ Liane — "Depends who's asking."
+> NAME — "Me."
+> A pause.
+> ✿ Liane — "Then sit. Nobody bargains standing up."
+> NAME drags the chair back with his foot and sits.
+> ──────────────  ◈  ──────────────
+> ✤ Gost, at the far end, laughs softly.
+> ✤ Gost — "You closed the bridge this morning?"
+> NAME — "Yes."
+> ✤ Gost — "Sixty carts a day used to cross it."
+> NAME — "Now none do."
+> ✤ Gost stops laughing.
+> ──────────────  ◈  ──────────────
+> ✿ Liane opens the ledger and turns it towards him.
+> ✿ Liane — "Here's what every day of closed bridge costs us."
+> A breath.
+> ✿ Liane — "And here's what we're willing to pay you to reopen it."
+> ✿ Liane stops her finger on the last line.
+> ✿ Liane — "Or would you rather know who sent you to close it?"
 
 **Why it works.**
 - The player wrote a single line; the narrator wrote three more of his and a gesture. They're all obvious — saying who's asking, sitting when invited, answering two questions he knows the answer to —, and they're in his voice: one word, the chair dragged with a foot.
@@ -167,32 +163,26 @@ The number of beats **is not a quota to fill**: if there's no material for a bea
 The first line weighs the most: if the register is wrong there, the mistake spreads through the whole turn. **The player's turn is played, not announced.**
 
 The player writes:
-```
-"The tower needs someone to hold it." I put the key down in front of Vesna. "I'm leaving tomorrow."
-```
+> "The tower needs someone to hold it." I put the key down in front of Vesna. "I'm leaving tomorrow."
+
 Wrong, because announced in the second person:
-```
-You tell her the tower needs someone, you put the key down in front of her and announce that you'll leave tomorrow.
-```
+> You tell her the tower needs someone, you put the key down in front of her and announce that you'll leave tomorrow.
+
 Wrong, because summarised:
-```
-NAME leaves her the key and tells her he's leaving tomorrow.
-```
+> NAME leaves her the key and tells her he's leaving tomorrow.
+
 Also wrong, because their lines are all lined up at the top and the reactions all after:
-```
-NAME — "The tower needs someone to hold it."
-NAME puts the key down in front of ❖ Vesna.
-NAME — "I'm leaving tomorrow."
-❖ Vesna looks at the key and doesn't touch it.
-```
+> NAME — "The tower needs someone to hold it."
+> NAME puts the key down in front of ❖ Vesna.
+> NAME — "I'm leaving tomorrow."
+> ❖ Vesna looks at the key and doesn't touch it.
+
 Right:
-```
-NAME — "The tower needs someone to hold it."
-❖ Vesna looks up from the map.
-NAME puts the key down in front of ❖ Vesna.
-❖ Vesna looks at the key and doesn't touch it.
-NAME — "I'm leaving tomorrow."
-```
+> NAME — "The tower needs someone to hold it."
+> ❖ Vesna looks up from the map.
+> NAME puts the key down in front of ❖ Vesna.
+> ❖ Vesna looks at the key and doesn't touch it.
+> NAME — "I'm leaving tomorrow."
 
 - **Their lines are the spine of the scene.** All of them are rendered, in the order they were written: their words become their lines of dialogue, one per row, **spoken as they wrote them**; their actions become one-line stage directions, one per row, never taken as implied because "it's obvious". The turn starts from their first line, and between one of their lines and the next whoever is there comes in — a look, a gesture, a line — at the point where it would happen. Whoever reacts doesn't answer something they haven't said yet, and doesn't anticipate something they wrote. After their last line the scene goes on up to the hand-off point, which depends on the degree of freedom.
 - **Rendering isn't repeating.** Add what they couldn't write — the sound, the distance covered, who stops to look, what stops happening around. Sensory enrichment and consequences, never new actions inside their lines: the obvious replies of back-and-forth come after their last line.
@@ -231,15 +221,13 @@ A real case: 3 beats, 2 breaks, correct glyphs, closing on tension. **Formally p
 
 ### Form check
 
-```
-[ ] numbers in the kit's form, always the same — never distances estimated under strain
-[ ] date as local day/month/year, never a counter
-[ ] paragraphs and sentences of different lengths; the strong moment takes more space
-[ ] bold only for headings and names, italics only for a one-line thought
-[ ] no vocabulary the character wouldn't have
-[ ] every line of dialogue and every stage direction of a character has glyph and name, both
-[ ] breaks and glyphs as in this file; panels as in the panels reference
-```
+> [ ] numbers in the kit's form, always the same — never distances estimated under strain
+> [ ] date as local day/month/year, never a counter
+> [ ] paragraphs and sentences of different lengths; the strong moment takes more space
+> [ ] bold only for headings and names, italics only for a one-line thought
+> [ ] no vocabulary the character wouldn't have
+> [ ] every line of dialogue and every stage direction of a character has glyph and name, both
+> [ ] breaks and glyphs as in this file; panels as in the panels reference
 
 ### When there are many facts to deliver
 
@@ -300,14 +288,12 @@ It isn't compressed into one or two turns: **it lasts 10-15 turns.**
 
 Two weights, each on a row of its own:
 
-```
-──────────────  ◈  ──────────────
-```
+> ──────────────  ◈  ──────────────
+
 The light break separates one beat from the next within the same scene.
 
-```
-━━━━━━━━━━━━━━  ✦  ━━━━━━━━━━━━━━
-```
+> ━━━━━━━━━━━━━━  ✦  ━━━━━━━━━━━━━━
+
 The heavy break marks a jump in time or place within the same turn. **A jump in place always has its break.**
 
 These two are always used, even in the first turn of a resumed session: never generic horizontal rules, `---`, asterisks or blank lines in their place.
@@ -318,10 +304,8 @@ These two are always used, even in the first turn of a resumed session: never ge
 
 Every recurring character receives a glyph at their first appearance and **keeps it for the whole campaign**. The glyph goes before the name **every time they speak or act**, so in a crowded scene you recognise who speaks even before reading.
 
-```
-❖ Vesna doesn't turn around. Her eyes stay on the thing.
-❖ Vesna — "Hold on a little longer."
-```
+> ❖ Vesna doesn't turn around. Her eyes stay on the thing.
+> ❖ Vesna — "Hold on a little longer."
 
 Repertoire: ❖ ◆ ✧ ✤ ❂ ✿ ✥ ❄ ✺ ☾ ✶ ❀. **◈ and ✦ aren't used as glyphs**: they're the break symbols.
 
